@@ -5952,5 +5952,25 @@
     "pct_to_1r": -85.3,
     "pct_to_target": -56.9,
     "pct_to_2r": -42.7
+  },
+  {
+    "date": "2026-12-01",
+    "time": "2026-12-01T04:40:07.712489+00:00",
+    "mode": "morning",
+    "symbol": "V",
+    "price": 428.75,
+    "entry": 428.75,
+    "stop": 408.655,
+    "target_1R": 448.845,
+    "target_1_5R": 458.8925,
+    "target_2R": 468.94,
+    "unrealized_pnl": 0.0,
+    "pnl_r": 0.0,
+    "days_held": 0.0,
+    "touched_1r": false,
+    "partial_exit_done": false,
+    "pct_to_1r": 0.0,
+    "pct_to_target": 0.0,
+    "pct_to_2r": 0.0
   }
 ]
