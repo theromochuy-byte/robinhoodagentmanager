@@ -752,10 +752,10 @@
     "fill_slip_pct": -0.61,
     "target_1_5R": 458.8925,
     "target_3R": 489.035,
-    "last_price": 429.12,
-    "unrealized_pnl": 0.54,
+    "last_price": 430.14,
+    "unrealized_pnl": 2.03,
     "touched_1r": false,
-    "checked_at": "2026-12-03T20:03:34.102150+00:00",
+    "checked_at": "2026-12-03T21:00:12.426890+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-02T15:23:52.099423+00:00",
     "retest_entry_price": 430.99,
@@ -764,10 +764,10 @@
     "retest_1r": 453.325,
     "retest_1_5r": 464.4925,
     "retest_outcome": "pending",
-    "retest_exit_r": -0.084,
-    "progress_pct": 1.2,
-    "est_days_to_target": 151.8,
-    "days_held": 2.6
+    "retest_exit_r": -0.038,
+    "progress_pct": 4.6,
+    "est_days_to_target": 39.6,
+    "days_held": 2.7
   },
   {
     "symbol": "MRNA",
@@ -801,10 +801,10 @@
     "fill_slip_pct": 0.0,
     "target_1_5R": 301.883,
     "target_3R": 359.966,
-    "last_price": 242.25,
-    "unrealized_pnl": -2.0,
+    "last_price": 245.96,
+    "unrealized_pnl": 2.79,
     "touched_1r": false,
-    "checked_at": "2026-12-03T20:03:34.102150+00:00",
+    "checked_at": "2026-12-03T21:00:12.426890+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-01T08:49:47.137359+00:00",
     "retest_entry_price": 230.0,
@@ -813,9 +813,9 @@
     "retest_1r": 254.922,
     "retest_1_5r": 267.383,
     "retest_outcome": "pending",
-    "retest_exit_r": 0.492,
-    "progress_pct": 17.4,
-    "est_days_to_target": 4.5,
-    "days_held": 1.3
+    "retest_exit_r": 0.64,
+    "progress_pct": 3.7,
+    "est_days_to_target": 46.4,
+    "days_held": 2.5
   }
 ]
