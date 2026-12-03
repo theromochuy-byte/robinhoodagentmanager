@@ -2,16 +2,16 @@
   "date": "2026-11-19",
   "new_entries": 1,
   "closed_today": 1,
-  "open_count": 31,
+  "open_count": 25,
   "entries": [
     {
       "symbol": "TGT",
       "type": "inverse_hns",
       "neckline": 166.49,
-      "stop": 148.9039,
-      "target_2R": 214.1122,
-      "risk_per_share": 21.7361,
-      "shares": 1.3802,
+      "stop": 148.9028,
+      "target_2R": 214.1143,
+      "risk_per_share": 21.7372,
+      "shares": 1.3801,
       "break_time": "2026-11-18T14:30:00Z",
       "bars_since_break": 3,
       "in_pullback": true,
@@ -27,10 +27,10 @@
     {
       "symbol": "AXP",
       "type": "inverse_hns",
-      "neckline": 328.31,
-      "stop": 309.6694,
-      "target_2R": 367.0761,
-      "risk_per_share": 19.1356,
+      "neckline": 326.49,
+      "stop": 309.6788,
+      "target_2R": 367.0574,
+      "risk_per_share": 19.1262,
       "shares": 1.1405,
       "break_time": "2026-11-02T14:30:00Z",
       "bars_since_break": 5,
@@ -45,14 +45,14 @@
       "touched_1r": false,
       "touched_2r": false,
       "outcome": "loss",
-      "exit_price": 309.6694,
+      "exit_price": 309.6788,
       "exit_time": "2026-11-19T14:30:00Z",
-      "pnl_per_share": -23.0106,
-      "pnl_dollars": -26.24,
+      "pnl_per_share": -23.0012,
+      "pnl_dollars": -26.23,
       "r_multiple": -1.203,
       "exit_reason": "stop",
       "days_held": 14.83
     }
   ],
-  "watching_count": 1
+  "watching_count": 0
 }

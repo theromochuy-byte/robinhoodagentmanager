@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-01",
+  "new_entries": 1,
+  "closed_today": 1,
+  "open_count": 30,
+  "entries": [
+    {
+      "symbol": "TSLA",
+      "type": "inverse_hns",
+      "neckline": 410.85,
+      "stop": 366.1069,
+      "target_2R": 506.6661,
+      "risk_per_share": 46.8531,
+      "shares": 0.6403,
+      "break_time": "2026-11-30T14:30:00Z",
+      "bars_since_break": 3,
+      "in_pullback": true,
+      "last_close": 424.98,
+      "last_bar_time": "2026-12-01T18:30:00Z",
+      "scan_date": "2026-12-01",
+      "entry": 424.98,
+      "entry_time": "2026-12-01T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [
+    {
+      "symbol": "LULU",
+      "type": "inverse_hns",
+      "neckline": 111.68,
+      "stop": 100.8192,
+      "target_2R": 137.2117,
+      "risk_per_share": 12.1308,
+      "shares": 2.473,
+      "break_time": "2026-11-04T14:30:00Z",
+      "bars_since_break": 3,
+      "in_pullback": true,
+      "last_close": 111.76,
+      "last_bar_time": "2026-11-05T18:30:00Z",
+      "scan_date": "2026-11-05",
+      "entry": 111.76,
+      "entry_time": "2026-11-05T18:30:00Z",
+      "status": "closed",
+      "max_price": 114.69,
+      "touched_1r": false,
+      "touched_2r": false,
+      "outcome": "loss",
+      "exit_price": 100.8192,
+      "exit_time": "2026-12-01T14:30:00Z",
+      "pnl_per_share": -10.9408,
+      "pnl_dollars": -27.06,
+      "r_multiple": -0.902,
+      "exit_reason": "stop",
+      "days_held": 25.83
+    }
+  ],
+  "watching_count": 4
+}

@@ -2,16 +2,16 @@
   "date": "2026-11-18",
   "new_entries": 0,
   "closed_today": 1,
-  "open_count": 31,
+  "open_count": 25,
   "entries": [],
   "closed": [
     {
       "symbol": "AMGN",
       "type": "inverse_hns",
       "neckline": 441.7599,
-      "stop": 414.0108,
-      "target_2R": 516.2484,
-      "risk_per_share": 34.0792,
+      "stop": 413.99,
+      "target_2R": 516.2899,
+      "risk_per_share": 34.1,
       "shares": 0.8369,
       "break_time": "2026-10-22T13:30:00Z",
       "bars_since_break": 5,
@@ -35,5 +35,5 @@
       "days_held": 23.04
     }
   ],
-  "watching_count": 2
+  "watching_count": 1
 }
