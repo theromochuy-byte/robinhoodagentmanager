@@ -9120,7 +9120,7 @@
     "neckline": 430.99,
     "break_time": "2026-11-27T14:30:00Z",
     "first_seen": "2026-11-27T22:40:53.350199+00:00",
-    "status": "watching",
+    "status": "expired",
     "suggested_entry": 430.99,
     "suggested_entry_zone": [
       428.8351,
@@ -9145,6 +9145,11 @@
         "time": "2026-12-03T21:00:17.651268+00:00",
         "price": 429.96,
         "note": "update"
+      },
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 429.96,
+        "note": "expired"
       }
     ],
     "trigger_time": null,
@@ -9152,7 +9157,7 @@
     "close_time": null,
     "close_price": null,
     "outcome": null,
-    "elapsed_watching_hours": null,
+    "elapsed_watching_hours": 167.3,
     "elapsed_total_hours": null,
     "quality_score": 0.1092,
     "bars_since_break": 30,
@@ -9251,7 +9256,7 @@
     "neckline": 393.83,
     "break_time": "2026-11-27T14:30:00Z",
     "first_seen": "2026-12-03T20:03:44.830666+00:00",
-    "status": "watching",
+    "status": "expired",
     "suggested_entry": 393.83,
     "suggested_entry_zone": [
       391.8608,
@@ -9271,6 +9276,11 @@
         "time": "2026-12-03T21:00:17.651268+00:00",
         "price": 424.54,
         "note": "update"
+      },
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 424.54,
+        "note": "expired"
       }
     ],
     "trigger_time": null,
@@ -9278,7 +9288,7 @@
     "close_time": null,
     "close_price": null,
     "outcome": null,
-    "elapsed_watching_hours": null,
+    "elapsed_watching_hours": 25.9,
     "elapsed_total_hours": null,
     "quality_score": 0.122,
     "bars_since_break": 30,
@@ -9293,7 +9303,7 @@
     "neckline": 395.43,
     "break_time": "2026-11-27T14:30:00Z",
     "first_seen": "2026-12-03T20:03:44.830666+00:00",
-    "status": "watching",
+    "status": "expired",
     "suggested_entry": 395.43,
     "suggested_entry_zone": [
       393.4529,
@@ -9313,6 +9323,11 @@
         "time": "2026-12-03T21:00:17.651268+00:00",
         "price": 424.54,
         "note": "update"
+      },
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 424.54,
+        "note": "expired"
       }
     ],
     "trigger_time": null,
@@ -9320,7 +9335,7 @@
     "close_time": null,
     "close_price": null,
     "outcome": null,
-    "elapsed_watching_hours": null,
+    "elapsed_watching_hours": 25.9,
     "elapsed_total_hours": null,
     "quality_score": 0.123,
     "bars_since_break": 30,
@@ -9355,6 +9370,11 @@
         "time": "2026-12-03T21:00:17.651268+00:00",
         "price": 424.54,
         "note": "update"
+      },
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 410.5,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -9364,10 +9384,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.1632,
-    "bars_since_break": 27,
+    "quality_score": 0.066,
+    "bars_since_break": 34,
     "sector_score": 3,
-    "last_seen": "2026-12-03T21:00:17.651268+00:00",
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
     "skip_reason": null
   },
   {
@@ -9397,6 +9417,11 @@
         "time": "2026-12-03T21:00:17.651268+00:00",
         "price": 424.54,
         "note": "update"
+      },
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 410.5,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -9406,10 +9431,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.1776,
-    "bars_since_break": 27,
+    "quality_score": 0.0804,
+    "bars_since_break": 34,
     "sector_score": 3,
-    "last_seen": "2026-12-03T21:00:17.651268+00:00",
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
     "skip_reason": null
   },
   {
@@ -9439,6 +9464,11 @@
         "time": "2026-12-03T21:00:17.651268+00:00",
         "price": 424.54,
         "note": "update"
+      },
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 410.5,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -9448,10 +9478,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.2688,
-    "bars_since_break": 20,
+    "quality_score": 0.1715,
+    "bars_since_break": 27,
     "sector_score": 3,
-    "last_seen": "2026-12-03T21:00:17.651268+00:00",
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
     "skip_reason": null
   },
   {
@@ -9481,6 +9511,11 @@
         "time": "2026-12-03T21:00:17.651268+00:00",
         "price": 308.015,
         "note": "update"
+      },
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 301.47,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -9490,10 +9525,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.4512,
-    "bars_since_break": 6,
+    "quality_score": 0.354,
+    "bars_since_break": 13,
     "sector_score": 3,
-    "last_seen": "2026-12-03T21:00:17.651268+00:00",
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
     "skip_reason": null
   },
   {
@@ -9523,6 +9558,11 @@
         "time": "2026-12-03T21:00:17.651268+00:00",
         "price": 169.51,
         "note": "update"
+      },
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 167.0,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -9532,10 +9572,306 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.3371,
-    "bars_since_break": 14,
+    "quality_score": 0.2399,
+    "bars_since_break": 21,
     "sector_score": 3,
-    "last_seen": "2026-12-03T21:00:17.651268+00:00",
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
+    "skip_reason": null
+  },
+  {
+    "id": "EW__inverse_hns__2026-12-04T15:30:00Z",
+    "symbol": "EW",
+    "type": "inverse_hns",
+    "neckline": 107.85,
+    "break_time": "2026-12-04T15:30:00Z",
+    "first_seen": "2026-12-04T21:59:57.912261+00:00",
+    "status": "watching",
+    "suggested_entry": 107.85,
+    "suggested_entry_zone": [
+      107.3107,
+      108.3892
+    ],
+    "stop": 102.7496,
+    "target_1R": 114.0104,
+    "target_2R": 119.6407,
+    "risk_per_share": 5.6304,
+    "price_history": [
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 107.69,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.4542,
+    "bars_since_break": 5,
+    "sector_score": 3,
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
+    "skip_reason": null
+  },
+  {
+    "id": "MRNA__inverse_hns__2026-11-30T14:30:00Z",
+    "symbol": "MRNA",
+    "type": "inverse_hns",
+    "neckline": 230.0,
+    "break_time": "2026-11-30T14:30:00Z",
+    "first_seen": "2026-12-04T21:59:57.912261+00:00",
+    "status": "watching",
+    "suggested_entry": 230.0,
+    "suggested_entry_zone": [
+      228.85,
+      231.15
+    ],
+    "stop": 205.078,
+    "target_1R": 274.202,
+    "target_2R": 308.7639,
+    "risk_per_share": 34.562,
+    "price_history": [
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 253.3,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.082,
+    "bars_since_break": 34,
+    "sector_score": 3,
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
+    "skip_reason": null
+  },
+  {
+    "id": "MRNA__cup_and_handle__2026-12-01T14:30:00Z",
+    "symbol": "MRNA",
+    "type": "cup_and_handle",
+    "neckline": 247.88,
+    "break_time": "2026-12-01T14:30:00Z",
+    "first_seen": "2026-12-04T21:59:57.912261+00:00",
+    "status": "watching",
+    "suggested_entry": 247.88,
+    "suggested_entry_zone": [
+      246.6406,
+      249.1194
+    ],
+    "stop": 220.4707,
+    "target_1R": 277.8793,
+    "target_2R": 306.5837,
+    "risk_per_share": 28.7043,
+    "price_history": [
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 253.3,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.1803,
+    "bars_since_break": 27,
+    "sector_score": 3,
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
+    "skip_reason": null
+  },
+  {
+    "id": "MRNA__inverse_hns__2026-12-02T14:30:00Z",
+    "symbol": "MRNA",
+    "type": "inverse_hns",
+    "neckline": 252.49,
+    "break_time": "2026-12-02T14:30:00Z",
+    "first_seen": "2026-12-04T21:59:57.912261+00:00",
+    "status": "watching",
+    "suggested_entry": 252.49,
+    "suggested_entry_zone": [
+      251.2276,
+      253.7524
+    ],
+    "stop": 226.8472,
+    "target_1R": 287.7428,
+    "target_2R": 318.1906,
+    "risk_per_share": 30.4478,
+    "price_history": [
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 253.3,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.273,
+    "bars_since_break": 20,
+    "sector_score": 3,
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
+    "skip_reason": null
+  },
+  {
+    "id": "SPGI__inverse_hns__2026-12-04T14:30:00Z",
+    "symbol": "SPGI",
+    "type": "inverse_hns",
+    "neckline": 472.45,
+    "break_time": "2026-12-04T14:30:00Z",
+    "first_seen": "2026-12-04T21:59:57.912261+00:00",
+    "status": "watching",
+    "suggested_entry": 472.45,
+    "suggested_entry_zone": [
+      470.0877,
+      474.8122
+    ],
+    "stop": 449.7771,
+    "target_1R": 496.0629,
+    "target_2R": 519.2058,
+    "risk_per_share": 23.1429,
+    "price_history": [
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 469.09,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.4407,
+    "bars_since_break": 6,
+    "sector_score": 3,
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
+    "skip_reason": null
+  },
+  {
+    "id": "ULTA__inverse_hns__2026-11-30T14:30:00Z",
+    "symbol": "ULTA",
+    "type": "inverse_hns",
+    "neckline": 645.055,
+    "break_time": "2026-11-30T14:30:00Z",
+    "first_seen": "2026-12-04T21:59:57.912261+00:00",
+    "status": "watching",
+    "suggested_entry": 645.055,
+    "suggested_entry_zone": [
+      641.8297,
+      648.2803
+    ],
+    "stop": 609.8099,
+    "target_1R": 699.4501,
+    "target_2R": 744.2702,
+    "risk_per_share": 44.8201,
+    "price_history": [
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 673.24,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.0551,
+    "bars_since_break": 34,
+    "sector_score": 3,
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
+    "skip_reason": null
+  },
+  {
+    "id": "ULTA__inverse_hns__2026-12-04T14:30:00Z",
+    "symbol": "ULTA",
+    "type": "inverse_hns",
+    "neckline": 674.0,
+    "break_time": "2026-12-04T14:30:00Z",
+    "first_seen": "2026-12-04T21:59:57.912261+00:00",
+    "status": "watching",
+    "suggested_entry": 674.0,
+    "suggested_entry_zone": [
+      670.63,
+      677.37
+    ],
+    "stop": 636.1601,
+    "target_1R": 723.6399,
+    "target_2R": 767.3798,
+    "risk_per_share": 43.7399,
+    "price_history": [
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 673.24,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.4447,
+    "bars_since_break": 6,
+    "sector_score": 3,
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
+    "skip_reason": null
+  },
+  {
+    "id": "ULTA__cup_and_handle__2026-12-04T14:30:00Z",
+    "symbol": "ULTA",
+    "type": "cup_and_handle",
+    "neckline": 655.51,
+    "break_time": "2026-12-04T14:30:00Z",
+    "first_seen": "2026-12-04T21:59:57.912261+00:00",
+    "status": "watching",
+    "suggested_entry": 655.51,
+    "suggested_entry_zone": [
+      652.2324,
+      658.7875
+    ],
+    "stop": 620.85,
+    "target_1R": 738.95,
+    "target_2R": 798.0,
+    "risk_per_share": 59.05,
+    "price_history": [
+      {
+        "time": "2026-12-04T21:59:57.912261+00:00",
+        "price": 673.24,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.4431,
+    "bars_since_break": 6,
+    "sector_score": 3,
+    "last_seen": "2026-12-04T21:59:57.912261+00:00",
     "skip_reason": null
   }
 ]

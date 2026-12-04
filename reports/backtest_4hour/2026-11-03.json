@@ -2,15 +2,15 @@
   "date": "2026-11-03",
   "new_entries": 1,
   "closed_today": 0,
-  "open_count": 18,
+  "open_count": 17,
   "entries": [
     {
       "symbol": "MO",
       "type": "inverse_hns",
       "neckline": 76.09,
-      "stop": 70.6284,
-      "target_2R": 88.9632,
-      "risk_per_share": 6.1116,
+      "stop": 70.6257,
+      "target_2R": 88.9686,
+      "risk_per_share": 6.1143,
       "shares": 4.8866,
       "break_time": "2026-10-29T17:30:00Z",
       "bars_since_break": 6,
@@ -24,5 +24,5 @@
     }
   ],
   "closed": [],
-  "watching_count": 8
+  "watching_count": 7
 }
