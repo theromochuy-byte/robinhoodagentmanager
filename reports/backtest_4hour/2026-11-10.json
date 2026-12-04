@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-10",
+  "new_entries": 2,
+  "closed_today": 0,
+  "open_count": 24,
+  "entries": [
+    {
+      "symbol": "TMO",
+      "type": "inverse_hns",
+      "neckline": 711.8545,
+      "stop": 649.6899,
+      "target_2R": 865.5401,
+      "risk_per_share": 71.9501,
+      "shares": 0.417,
+      "break_time": "2026-11-09T18:30:00Z",
+      "bars_since_break": 2,
+      "in_pullback": true,
+      "last_close": 718.51,
+      "last_bar_time": "2026-11-10T18:30:00Z",
+      "scan_date": "2026-11-10",
+      "entry": 718.51,
+      "entry_time": "2026-11-10T18:30:00Z",
+      "status": "open"
+    },
+    {
+      "symbol": "BBY",
+      "type": "inverse_hns",
+      "neckline": 100.58,
+      "stop": 89.966,
+      "target_2R": 124.178,
+      "risk_per_share": 11.404,
+      "shares": 2.6307,
+      "break_time": "2026-11-04T18:30:00Z",
+      "bars_since_break": 8,
+      "in_pullback": true,
+      "last_close": 104.1,
+      "last_bar_time": "2026-11-10T18:30:00Z",
+      "scan_date": "2026-11-10",
+      "entry": 104.1,
+      "entry_time": "2026-11-10T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 9
+}

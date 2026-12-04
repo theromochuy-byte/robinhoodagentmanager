@@ -1,0 +1,45 @@
+{
+  "from_date": "2026-09-10",
+  "to_date": "2026-12-03",
+  "symbols_scanned": 188,
+  "total_entries": 39,
+  "closed_trades": 8,
+  "wins_3r": 0,
+  "wins_2r": 0,
+  "losses": 7,
+  "breakevens": 1,
+  "win_rate": 0.0,
+  "full_win_rate": 0.0,
+  "avg_R": -1.079,
+  "total_R": -8.63,
+  "closed_pnl": -239.34,
+  "open_unrealized": 94.81,
+  "total_pnl": -144.53,
+  "open_positions": 31,
+  "equity_start": 1500.0,
+  "equity_end": 1260.66,
+  "by_pattern": {
+    "inverse_hns": {
+      "wins_3r": 0,
+      "wins_2r": 0,
+      "losses": 7,
+      "breakevens": 1,
+      "avg_R": -1.079,
+      "avg_days_held": 12.0
+    },
+    "double_bottom": {
+      "wins_3r": 0,
+      "wins_2r": 0,
+      "losses": 0,
+      "breakevens": 0,
+      "avg_R": 0.0,
+      "avg_days_held": 0.0
+    }
+  },
+  "avg_days_held": {
+    "wins_3r": 0.0,
+    "wins_2r": 0.0,
+    "losses": 10.4,
+    "breakevens": 23.0
+  }
+}

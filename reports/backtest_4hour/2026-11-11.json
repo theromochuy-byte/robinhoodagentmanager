@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-11",
+  "new_entries": 2,
+  "closed_today": 0,
+  "open_count": 26,
+  "entries": [
+    {
+      "symbol": "CL",
+      "type": "inverse_hns",
+      "neckline": 97.5,
+      "stop": 88.0118,
+      "target_2R": 120.1815,
+      "risk_per_share": 10.7232,
+      "shares": 2.7977,
+      "break_time": "2026-11-04T14:30:00Z",
+      "bars_since_break": 11,
+      "in_pullback": true,
+      "last_close": 98.03,
+      "last_bar_time": "2026-11-11T18:30:00Z",
+      "scan_date": "2026-11-11",
+      "entry": 98.03,
+      "entry_time": "2026-11-11T18:30:00Z",
+      "status": "open"
+    },
+    {
+      "symbol": "PRU",
+      "type": "inverse_hns",
+      "neckline": 119.765,
+      "stop": 109.852,
+      "target_2R": 161.0561,
+      "risk_per_share": 17.068,
+      "shares": 1.7577,
+      "break_time": "2026-11-04T14:30:00Z",
+      "bars_since_break": 11,
+      "in_pullback": true,
+      "last_close": 123.04,
+      "last_bar_time": "2026-11-11T18:30:00Z",
+      "scan_date": "2026-11-11",
+      "entry": 123.04,
+      "entry_time": "2026-11-11T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 10
+}

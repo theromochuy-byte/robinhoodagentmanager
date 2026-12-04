@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "new_entries": 1,
+  "closed_today": 0,
+  "open_count": 31,
+  "entries": [
+    {
+      "symbol": "VZ",
+      "type": "inverse_hns",
+      "neckline": 47.15,
+      "stop": 44.0405,
+      "target_2R": 53.504,
+      "risk_per_share": 3.1545,
+      "shares": 7.9458,
+      "break_time": "2026-11-24T14:30:00Z",
+      "bars_since_break": 10,
+      "in_pullback": true,
+      "last_close": 47.805,
+      "last_bar_time": "2026-12-02T18:30:00Z",
+      "scan_date": "2026-12-02",
+      "entry": 47.805,
+      "entry_time": "2026-12-02T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 4
+}

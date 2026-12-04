@@ -1,0 +1,129 @@
+{
+  "as_of": "2026-12-03T21:00:17.657933+00:00",
+  "scan_date": "2026-12-03",
+  "regime": {
+    "spy_ema20": "bull",
+    "vix": 14.55,
+    "high_vix": false
+  },
+  "sector_scores": {
+    "XLB": 3,
+    "XLC": 3,
+    "XLE": 3,
+    "XLF": 3,
+    "XLI": 3,
+    "XLK": 3,
+    "XLP": 3,
+    "XLRE": 3,
+    "XLU": 3,
+    "XLV": 3,
+    "XLY": 3
+  },
+  "watching": [
+    {
+      "symbol": "BIIB",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.4512,
+      "bars_since_break": 6,
+      "neckline": 269.85,
+      "last_price": 308.015,
+      "stop": 251.2113,
+      "target_1R": 338.7887,
+      "target_2R": 382.5773
+    },
+    {
+      "symbol": "EMR",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.3371,
+      "bars_since_break": 14,
+      "neckline": 169.88,
+      "last_price": 169.51,
+      "stop": 159.1599,
+      "target_1R": 181.3001,
+      "target_2R": 192.3702
+    },
+    {
+      "symbol": "TSLA",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.2688,
+      "bars_since_break": 20,
+      "neckline": 414.23,
+      "last_price": 424.54,
+      "stop": 375.6771,
+      "target_1R": 462.1629,
+      "target_2R": 505.4058
+    },
+    {
+      "symbol": "TSLA",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.1776,
+      "bars_since_break": 27,
+      "neckline": 404.4,
+      "last_price": 424.54,
+      "stop": 361.8295,
+      "target_1R": 452.6305,
+      "target_2R": 498.031
+    },
+    {
+      "symbol": "TSLA",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.1632,
+      "bars_since_break": 27,
+      "neckline": 404.4,
+      "last_price": 424.54,
+      "stop": 373.5139,
+      "target_1R": 440.9461,
+      "target_2R": 474.6622
+    },
+    {
+      "symbol": "TSLA",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.123,
+      "bars_since_break": 30,
+      "neckline": 395.43,
+      "last_price": 424.54,
+      "stop": 364.0902,
+      "target_1R": 431.3098,
+      "target_2R": 464.9195
+    },
+    {
+      "symbol": "TSLA",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.122,
+      "bars_since_break": 30,
+      "neckline": 393.83,
+      "last_price": 424.54,
+      "stop": 363.4102,
+      "target_1R": 431.9898,
+      "target_2R": 466.2795
+    },
+    {
+      "symbol": "V",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.1092,
+      "bars_since_break": 30,
+      "neckline": 430.99,
+      "last_price": 429.96,
+      "stop": 408.655,
+      "target_1R": 454.025,
+      "target_2R": 476.7099
+    }
+  ],
+  "triggered_today": [],
+  "new_entries": 0,
+  "skipped": [],
+  "open_positions": 2,
+  "equity": {
+    "starting": 2500.0,
+    "in_use": 939.81,
+    "available": 1560.19
+  }
+}
