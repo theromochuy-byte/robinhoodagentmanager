@@ -755,7 +755,7 @@
     "last_price": 429.4,
     "unrealized_pnl": 0.95,
     "touched_1r": false,
-    "checked_at": "2026-12-12T07:03:02.539271+00:00",
+    "checked_at": "2026-12-12T10:00:26.724408+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-02T15:23:52.099423+00:00",
     "retest_entry_price": 430.99,
@@ -766,8 +766,8 @@
     "retest_outcome": "pending",
     "retest_exit_r": -0.071,
     "progress_pct": 2.2,
-    "est_days_to_target": 359.7,
-    "days_held": 11.1
+    "est_days_to_target": 363.7,
+    "days_held": 11.2
   },
   {
     "symbol": "MRNA",
@@ -804,7 +804,7 @@
     "last_price": 235.11,
     "unrealized_pnl": -11.22,
     "touched_1r": false,
-    "checked_at": "2026-12-12T07:03:02.539271+00:00",
+    "checked_at": "2026-12-12T10:00:26.724408+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-01T08:49:47.137359+00:00",
     "retest_entry_price": 230.0,
