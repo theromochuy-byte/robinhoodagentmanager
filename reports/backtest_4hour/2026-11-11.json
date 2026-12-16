@@ -1,28 +1,9 @@
 {
   "date": "2026-11-11",
-  "new_entries": 1,
+  "new_entries": 0,
   "closed_today": 0,
-  "open_count": 22,
-  "entries": [
-    {
-      "symbol": "PRU",
-      "type": "inverse_hns",
-      "neckline": 119.765,
-      "stop": 109.8452,
-      "target_2R": 161.0695,
-      "risk_per_share": 17.0748,
-      "shares": 1.757,
-      "break_time": "2026-11-04T14:30:00Z",
-      "bars_since_break": 11,
-      "in_pullback": true,
-      "last_close": 123.04,
-      "last_bar_time": "2026-11-11T18:30:00Z",
-      "scan_date": "2026-11-11",
-      "entry": 123.04,
-      "entry_time": "2026-11-11T18:30:00Z",
-      "status": "open"
-    }
-  ],
+  "open_count": 4,
+  "entries": [],
   "closed": [],
-  "watching_count": 10
+  "watching_count": 7
 }
