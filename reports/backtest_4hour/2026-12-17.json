@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-17",
+  "new_entries": 1,
+  "closed_today": 0,
+  "open_count": 13,
+  "entries": [
+    {
+      "symbol": "AMT",
+      "type": "inverse_hns",
+      "neckline": 193.74,
+      "stop": 180.951,
+      "target_2R": 222.7679,
+      "risk_per_share": 13.939,
+      "shares": 1.9242,
+      "break_time": "2026-12-16T14:30:00Z",
+      "bars_since_break": 3,
+      "in_pullback": true,
+      "last_close": 196.15,
+      "last_bar_time": "2026-12-17T18:30:00Z",
+      "scan_date": "2026-12-17",
+      "entry": 196.15,
+      "entry_time": "2026-12-17T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 2
+}

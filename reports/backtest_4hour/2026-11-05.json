@@ -1,28 +1,9 @@
 {
   "date": "2026-11-05",
-  "new_entries": 1,
+  "new_entries": 0,
   "closed_today": 0,
-  "open_count": 5,
-  "entries": [
-    {
-      "symbol": "NKE",
-      "type": "inverse_hns",
-      "neckline": 38.4999,
-      "stop": 35.7829,
-      "target_2R": 45.2093,
-      "risk_per_share": 3.1421,
-      "shares": 9.5476,
-      "break_time": "2026-10-30T13:30:00Z",
-      "bars_since_break": 9,
-      "in_pullback": true,
-      "last_close": 39.56,
-      "last_bar_time": "2026-11-05T18:30:00Z",
-      "scan_date": "2026-11-05",
-      "entry": 39.56,
-      "entry_time": "2026-11-05T18:30:00Z",
-      "status": "open"
-    }
-  ],
+  "open_count": 4,
+  "entries": [],
   "closed": [],
   "watching_count": 8
 }

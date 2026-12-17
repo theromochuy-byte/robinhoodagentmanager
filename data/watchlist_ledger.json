@@ -9961,6 +9961,11 @@
         "time": "2026-12-16T22:11:21.878476+00:00",
         "price": 204.065,
         "note": "first_seen"
+      },
+      {
+        "time": "2026-12-17T22:39:24.573840+00:00",
+        "price": 219.71,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -9970,10 +9975,47 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.2637,
-    "bars_since_break": 20,
+    "quality_score": 0.1664,
+    "bars_since_break": 27,
     "sector_score": 3,
-    "last_seen": "2026-12-16T22:11:21.878476+00:00",
+    "last_seen": "2026-12-17T22:39:24.573840+00:00",
+    "skip_reason": "low_quality"
+  },
+  {
+    "id": "META__inverse_hns__2026-12-17T14:30:00Z",
+    "symbol": "META",
+    "type": "inverse_hns",
+    "neckline": 692.65,
+    "break_time": "2026-12-17T14:30:00Z",
+    "first_seen": "2026-12-17T22:39:24.573840+00:00",
+    "status": "watching",
+    "suggested_entry": 692.65,
+    "suggested_entry_zone": [
+      689.1867,
+      696.1132
+    ],
+    "stop": 642.7116,
+    "target_1R": 755.6684,
+    "target_2R": 812.1468,
+    "risk_per_share": 56.4784,
+    "price_history": [
+      {
+        "time": "2026-12-17T22:39:24.573840+00:00",
+        "price": 703.84,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.4527,
+    "bars_since_break": 6,
+    "sector_score": 3,
+    "last_seen": "2026-12-17T22:39:24.573840+00:00",
     "skip_reason": null
   }
 ]

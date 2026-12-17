@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-16T22:11:21.885978+00:00",
-  "scan_date": "2026-12-16",
+  "as_of": "2026-12-17T22:39:24.581559+00:00",
+  "scan_date": "2026-12-17",
   "regime": {
     "spy_ema20": "bull",
     "vix": 14.55,
@@ -21,25 +21,58 @@
   },
   "watching": [
     {
+      "symbol": "META",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.4527,
+      "bars_since_break": 6,
+      "neckline": 692.65,
+      "last_price": 703.84,
+      "stop": 642.7116,
+      "target_1R": 755.6684,
+      "target_2R": 812.1468
+    },
+    {
       "symbol": "ANET",
       "type": "cup_and_handle",
       "sector_score": 3,
-      "quality_score": 0.2637,
-      "bars_since_break": 20,
+      "quality_score": 0.1664,
+      "bars_since_break": 27,
       "neckline": 198.62,
-      "last_price": 204.065,
+      "last_price": 219.71,
       "stop": 182.159,
       "target_1R": 216.171,
       "target_2R": 233.1771
     }
   ],
-  "triggered_today": [],
-  "new_entries": 0,
+  "triggered_today": [
+    {
+      "symbol": "ANET",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.4702,
+      "signal_price": 219.71,
+      "stop": 189.4294,
+      "target_1R": 235.3906,
+      "target_2R": 258.3712
+    },
+    {
+      "symbol": "NET",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.4594,
+      "signal_price": 366.23,
+      "stop": 326.9402,
+      "target_1R": 390.1398,
+      "target_2R": 421.7396
+    }
+  ],
+  "new_entries": 2,
   "skipped": [],
   "open_positions": 2,
   "equity": {
     "starting": 2500.0,
-    "in_use": 939.81,
-    "available": 1560.19
+    "in_use": 1997.32,
+    "available": 502.68
   }
 }
