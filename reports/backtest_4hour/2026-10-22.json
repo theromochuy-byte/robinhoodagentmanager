@@ -1,9 +1,28 @@
 {
   "date": "2026-10-22",
-  "new_entries": 0,
+  "new_entries": 1,
   "closed_today": 0,
-  "open_count": 0,
-  "entries": [],
+  "open_count": 3,
+  "entries": [
+    {
+      "symbol": "BBY",
+      "type": "inverse_hns",
+      "neckline": 90.55,
+      "stop": 81.7571,
+      "target_2R": 117.3758,
+      "risk_per_share": 11.8729,
+      "shares": 2.5268,
+      "break_time": "2026-10-15T13:30:00Z",
+      "bars_since_break": 11,
+      "in_pullback": true,
+      "last_close": 99.83,
+      "last_bar_time": "2026-10-22T17:30:00Z",
+      "scan_date": "2026-10-22",
+      "entry": 99.83,
+      "entry_time": "2026-10-22T17:30:00Z",
+      "status": "open"
+    }
+  ],
   "closed": [],
-  "watching_count": 2
+  "watching_count": 1
 }
