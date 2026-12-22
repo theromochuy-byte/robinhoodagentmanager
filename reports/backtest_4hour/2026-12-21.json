@@ -2,15 +2,15 @@
   "date": "2026-12-21",
   "new_entries": 2,
   "closed_today": 0,
-  "open_count": 18,
+  "open_count": 15,
   "entries": [
     {
       "symbol": "DHR",
       "type": "inverse_hns",
       "neckline": 236.88,
-      "stop": 214.5156,
-      "target_2R": 283.7837,
-      "risk_per_share": 23.0894,
+      "stop": 214.5155,
+      "target_2R": 283.784,
+      "risk_per_share": 23.0895,
       "shares": 1.2993,
       "break_time": "2026-12-21T14:30:00Z",
       "bars_since_break": 1,
@@ -26,9 +26,9 @@
       "symbol": "AMT",
       "type": "inverse_hns",
       "neckline": 193.74,
-      "stop": 180.9515,
-      "target_2R": 222.7671,
-      "risk_per_share": 13.9385,
+      "stop": 180.9514,
+      "target_2R": 222.7672,
+      "risk_per_share": 13.9386,
       "shares": 1.9242,
       "break_time": "2026-12-16T14:30:00Z",
       "bars_since_break": 7,
@@ -42,5 +42,5 @@
     }
   ],
   "closed": [],
-  "watching_count": 4
+  "watching_count": 3
 }

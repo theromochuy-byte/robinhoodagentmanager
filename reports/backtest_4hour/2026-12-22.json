@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-22",
+  "new_entries": 2,
+  "closed_today": 0,
+  "open_count": 17,
+  "entries": [
+    {
+      "symbol": "BSX",
+      "type": "inverse_hns",
+      "neckline": 45.58,
+      "stop": 41.4335,
+      "target_2R": 54.3681,
+      "risk_per_share": 4.3115,
+      "shares": 6.9581,
+      "break_time": "2026-12-15T14:30:00Z",
+      "bars_since_break": 11,
+      "in_pullback": true,
+      "last_close": 45.795,
+      "last_bar_time": "2026-12-22T18:30:00Z",
+      "scan_date": "2026-12-22",
+      "entry": 45.795,
+      "entry_time": "2026-12-22T18:30:00Z",
+      "status": "open"
+    },
+    {
+      "symbol": "AMT",
+      "type": "inverse_hns",
+      "neckline": 193.74,
+      "stop": 180.9514,
+      "target_2R": 222.7672,
+      "risk_per_share": 13.9386,
+      "shares": 1.9242,
+      "break_time": "2026-12-16T14:30:00Z",
+      "bars_since_break": 9,
+      "in_pullback": true,
+      "last_close": 200.17,
+      "last_bar_time": "2026-12-22T18:30:00Z",
+      "scan_date": "2026-12-22",
+      "entry": 200.17,
+      "entry_time": "2026-12-22T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 4
+}
