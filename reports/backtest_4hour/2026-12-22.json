@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "new_entries": 2,
+  "new_entries": 3,
   "closed_today": 0,
-  "open_count": 17,
+  "open_count": 18,
   "entries": [
     {
       "symbol": "BSX",
@@ -15,10 +15,10 @@
       "break_time": "2026-12-15T14:30:00Z",
       "bars_since_break": 11,
       "in_pullback": true,
-      "last_close": 45.795,
+      "last_close": 45.86,
       "last_bar_time": "2026-12-22T18:30:00Z",
       "scan_date": "2026-12-22",
-      "entry": 45.795,
+      "entry": 45.86,
       "entry_time": "2026-12-22T18:30:00Z",
       "status": "open"
     },
@@ -33,14 +33,32 @@
       "break_time": "2026-12-16T14:30:00Z",
       "bars_since_break": 9,
       "in_pullback": true,
-      "last_close": 200.17,
+      "last_close": 200.59,
       "last_bar_time": "2026-12-22T18:30:00Z",
       "scan_date": "2026-12-22",
-      "entry": 200.17,
+      "entry": 200.59,
+      "entry_time": "2026-12-22T18:30:00Z",
+      "status": "open"
+    },
+    {
+      "symbol": "WELL",
+      "type": "inverse_hns",
+      "neckline": 258.225,
+      "stop": 244.121,
+      "target_2R": 287.4829,
+      "risk_per_share": 14.454,
+      "shares": 1.4503,
+      "break_time": "2026-12-22T14:30:00Z",
+      "bars_since_break": 1,
+      "in_pullback": true,
+      "last_close": 258.57,
+      "last_bar_time": "2026-12-22T18:30:00Z",
+      "scan_date": "2026-12-22",
+      "entry": 258.57,
       "entry_time": "2026-12-22T18:30:00Z",
       "status": "open"
     }
   ],
   "closed": [],
-  "watching_count": 4
+  "watching_count": 2
 }
