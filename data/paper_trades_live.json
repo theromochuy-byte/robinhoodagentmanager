@@ -867,7 +867,7 @@
     "last_price": 230.67,
     "unrealized_pnl": 18.19,
     "touched_1r": false,
-    "checked_at": "2026-12-21T22:02:51.756477+00:00",
+    "checked_at": "2026-12-22T01:10:47.207860+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-18T00:32:24.510761+00:00",
     "retest_entry_price": 212.155,
@@ -878,8 +878,8 @@
     "retest_outcome": "pending",
     "retest_exit_r": 0.815,
     "progress_pct": 24.2,
-    "est_days_to_target": 8.7,
-    "days_held": 3.9
+    "est_days_to_target": 9.0,
+    "days_held": 4.0
   },
   {
     "symbol": "NET",
@@ -916,7 +916,7 @@
     "last_price": 398.0,
     "unrealized_pnl": 40.85,
     "touched_1r": false,
-    "checked_at": "2026-12-21T22:02:51.756477+00:00",
+    "checked_at": "2026-12-22T01:10:47.207860+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-18T00:32:24.510761+00:00",
     "retest_entry_price": 357.5,
@@ -927,8 +927,8 @@
     "retest_outcome": "pending",
     "retest_exit_r": 1.325,
     "progress_pct": 54.5,
-    "est_days_to_target": 2.3,
-    "days_held": 3.9
+    "est_days_to_target": 2.4,
+    "days_held": 4.0
   },
   {
     "symbol": "VZ",
@@ -965,7 +965,7 @@
     "last_price": 50.18,
     "unrealized_pnl": 0.87,
     "touched_1r": false,
-    "checked_at": "2026-12-21T22:02:51.756477+00:00",
+    "checked_at": "2026-12-22T01:10:47.207860+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-19T00:28:28.917496+00:00",
     "retest_entry_price": 49.56,
@@ -976,18 +976,18 @@
     "retest_outcome": "pending",
     "retest_exit_r": 0.277,
     "progress_pct": 1.7,
-    "est_days_to_target": 121.5,
-    "days_held": 2.9
+    "est_days_to_target": 127.0,
+    "days_held": 3.0
   },
   {
     "symbol": "AMZN",
     "type": "cup_and_handle",
     "neckline": 267.0,
     "stop": 248.789,
-    "target_1R": 287.931,
-    "target_2R": 307.5021,
-    "risk_per_share": 19.571,
-    "shares": 2.329,
+    "target_1R": 290.451,
+    "target_2R": 311.282,
+    "risk_per_share": 20.831,
+    "shares": 2.3181,
     "break_time": "2026-12-21T14:30:00Z",
     "bars_since_break": 6,
     "in_pullback": true,
@@ -1002,8 +1002,27 @@
     "entry_day_of_week": 0,
     "signal_price": 269.495,
     "signal_time": "2026-12-21T20:30:00Z",
-    "status": "pending_fill",
+    "status": "entered",
     "quality_score": 0.4508,
-    "sector_score": 3
+    "sector_score": 3,
+    "entry": 269.62,
+    "entry_time": "2026-12-22T01:10:46.411635+00:00",
+    "fill_slip": 0.125,
+    "fill_slip_pct": 0.05,
+    "target_1_5R": 300.8665,
+    "target_3R": 332.113,
+    "last_price": 269.62,
+    "unrealized_pnl": 0.0,
+    "touched_1r": false,
+    "checked_at": "2026-12-22T01:10:47.207860+00:00",
+    "retest_detected": true,
+    "retest_date": "2026-12-22T01:10:47.207860+00:00",
+    "retest_entry_price": 267.0,
+    "retest_stop": 248.789,
+    "retest_risk_per_share": 18.211,
+    "retest_1r": 285.211,
+    "retest_1_5r": 294.3165,
+    "retest_outcome": "pending",
+    "retest_exit_r": 0.144
   }
 ]
