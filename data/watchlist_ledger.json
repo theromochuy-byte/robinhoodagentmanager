@@ -10038,6 +10038,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 730.6999,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 730.23,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10047,10 +10052,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.0777,
-    "bars_since_break": 33,
+    "quality_score": 0.0638,
+    "bars_since_break": 34,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
     "skip_reason": null
   },
   {
@@ -10095,6 +10100,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 719.54,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 718.8,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10107,7 +10117,7 @@
     "quality_score": 0.1935,
     "bars_since_break": 25,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
     "skip_reason": null
   },
   {
@@ -10152,6 +10162,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 495.59,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 496.59,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10161,11 +10176,11 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.1824,
-    "bars_since_break": 26,
+    "quality_score": 0.1685,
+    "bars_since_break": 27,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
-    "skip_reason": null
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
+    "skip_reason": "low_quality"
   },
   {
     "id": "AMT__inverse_hns__2026-12-18T14:30:00Z",
@@ -10209,6 +10224,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 200.77,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 201.12,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10218,11 +10238,11 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.1853,
-    "bars_since_break": 26,
+    "quality_score": 0.1714,
+    "bars_since_break": 27,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
-    "skip_reason": null
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
+    "skip_reason": "low_quality"
   },
   {
     "id": "AMT__cup_and_handle__2026-12-18T14:30:00Z",
@@ -10266,6 +10286,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 200.77,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 201.12,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10275,11 +10300,11 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.1675,
-    "bars_since_break": 26,
+    "quality_score": 0.1536,
+    "bars_since_break": 27,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
-    "skip_reason": null
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
+    "skip_reason": "low_quality"
   },
   {
     "id": "ANET__inverse_hns__2026-12-17T14:30:00Z",
@@ -10323,6 +10348,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 230.93,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 231.84,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10332,10 +10362,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.0952,
-    "bars_since_break": 33,
+    "quality_score": 0.0813,
+    "bars_since_break": 34,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
     "skip_reason": "low_quality"
   },
   {
@@ -10380,6 +10410,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 279.76,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 280.1,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10389,11 +10424,11 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.1718,
-    "bars_since_break": 26,
+    "quality_score": 0.1579,
+    "bars_since_break": 27,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
-    "skip_reason": null
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
+    "skip_reason": "low_quality"
   },
   {
     "id": "DG__cup_and_handle__2026-12-18T14:30:00Z",
@@ -10437,6 +10472,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 140.42,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 140.69,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10446,10 +10486,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.1657,
-    "bars_since_break": 26,
+    "quality_score": 0.1518,
+    "bars_since_break": 27,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
     "skip_reason": null
   },
   {
@@ -10573,6 +10613,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 50.775,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 50.84,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10582,10 +10627,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.2309,
-    "bars_since_break": 21,
+    "quality_score": 0.217,
+    "bars_since_break": 22,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
     "skip_reason": null
   },
   {
@@ -10620,6 +10665,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 272.32,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 273.2,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10629,10 +10679,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.2702,
-    "bars_since_break": 19,
+    "quality_score": 0.2563,
+    "bars_since_break": 20,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
     "skip_reason": "low_quality"
   },
   {
@@ -10667,6 +10717,11 @@
         "time": "2026-12-23T19:56:18.550578+00:00",
         "price": 394.02,
         "note": "update"
+      },
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 395.32,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10676,10 +10731,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.2706,
-    "bars_since_break": 19,
+    "quality_score": 0.2567,
+    "bars_since_break": 20,
     "sector_score": 3,
-    "last_seen": "2026-12-23T19:56:18.550578+00:00",
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
     "skip_reason": "low_quality"
   },
   {
@@ -10723,5 +10778,42 @@
     "sector_score": 3,
     "last_seen": "2026-12-22T23:39:40.496619+00:00",
     "skip_reason": null
+  },
+  {
+    "id": "DIS__inverse_hns__2026-12-23T14:30:00Z",
+    "symbol": "DIS",
+    "type": "inverse_hns",
+    "neckline": 134.39,
+    "break_time": "2026-12-23T14:30:00Z",
+    "first_seen": "2026-12-23T23:39:07.719812+00:00",
+    "status": "watching",
+    "suggested_entry": 134.39,
+    "suggested_entry_zone": [
+      133.718,
+      135.0619
+    ],
+    "stop": 127.3282,
+    "target_1R": 141.9618,
+    "target_2R": 149.2786,
+    "risk_per_share": 7.3168,
+    "price_history": [
+      {
+        "time": "2026-12-23T23:39:07.719812+00:00",
+        "price": 134.94,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.4429,
+    "bars_since_break": 6,
+    "sector_score": 3,
+    "last_seen": "2026-12-23T23:39:07.719812+00:00",
+    "skip_reason": "low_quality"
   }
 ]
