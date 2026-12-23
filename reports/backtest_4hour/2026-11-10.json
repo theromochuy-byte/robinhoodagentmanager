@@ -8,10 +8,10 @@
       "symbol": "TMO",
       "type": "inverse_hns",
       "neckline": 711.8545,
-      "stop": 649.7043,
-      "target_2R": 865.5713,
-      "risk_per_share": 71.9557,
-      "shares": 0.4169,
+      "stop": 649.6708,
+      "target_2R": 865.6384,
+      "risk_per_share": 71.9892,
+      "shares": 0.4167,
       "break_time": "2026-11-09T18:30:00Z",
       "bars_since_break": 2,
       "in_pullback": true,
@@ -24,5 +24,5 @@
     }
   ],
   "closed": [],
-  "watching_count": 6
+  "watching_count": 5
 }
