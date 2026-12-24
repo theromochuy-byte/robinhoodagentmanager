@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T19:57:27.482167+00:00",
+  "as_of": "2026-12-24T23:20:23.892471+00:00",
   "scan_date": "2026-12-24",
   "regime": {
     "spy_ema20": "bull",
@@ -21,6 +21,18 @@
   },
   "watching": [
     {
+      "symbol": "HCA",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.5054,
+      "bars_since_break": 2,
+      "neckline": 516.35,
+      "last_price": 515.99,
+      "stop": 482.135,
+      "target_1R": 551.125,
+      "target_2R": 585.6199
+    },
+    {
       "symbol": "PANW",
       "type": "inverse_hns",
       "sector_score": 3,
@@ -28,9 +40,9 @@
       "bars_since_break": 3,
       "neckline": 503.5,
       "last_price": 500.94,
-      "stop": 470.9397,
-      "target_1R": 538.2271,
-      "target_2R": 571.8708
+      "stop": 470.9398,
+      "target_1R": 538.227,
+      "target_2R": 571.8706
     },
     {
       "symbol": "DIS",
@@ -40,9 +52,9 @@
       "bars_since_break": 10,
       "neckline": 134.39,
       "last_price": 136.04,
-      "stop": 127.3281,
-      "target_1R": 141.9619,
-      "target_2R": 149.2788
+      "stop": 127.3282,
+      "target_1R": 141.9618,
+      "target_2R": 149.2786
     },
     {
       "symbol": "NET",
@@ -54,7 +66,7 @@
       "last_price": 395.93,
       "stop": 359.2486,
       "target_1R": 414.7514,
-      "target_2R": 442.5027
+      "target_2R": 442.5028
     },
     {
       "symbol": "AMZN",
@@ -64,9 +76,9 @@
       "bars_since_break": 24,
       "neckline": 267.0,
       "last_price": 274.31,
-      "stop": 248.789,
-      "target_1R": 287.931,
-      "target_2R": 307.5021
+      "stop": 248.7929,
+      "target_1R": 287.9271,
+      "target_2R": 307.4942
     },
     {
       "symbol": "VZ",
@@ -84,13 +96,13 @@
       "symbol": "TMO",
       "type": "inverse_hns",
       "sector_score": 3,
-      "quality_score": 0.1241,
-      "bars_since_break": 30,
+      "quality_score": 0.1379,
+      "bars_since_break": 29,
       "neckline": 717.64,
-      "last_price": 726.5179,
-      "stop": 659.1182,
-      "target_1R": 777.7818,
-      "target_2R": 837.1135
+      "last_price": 727.68,
+      "stop": 659.2627,
+      "target_1R": 777.6373,
+      "target_2R": 836.8246
     },
     {
       "symbol": "AMT",
@@ -100,9 +112,9 @@
       "bars_since_break": 31,
       "neckline": 197.005,
       "last_price": 203.87,
-      "stop": 178.731,
-      "target_1R": 219.239,
-      "target_2R": 239.493
+      "stop": 178.7309,
+      "target_1R": 219.2391,
+      "target_2R": 239.4931
     },
     {
       "symbol": "PANW",
@@ -112,9 +124,9 @@
       "bars_since_break": 31,
       "neckline": 481.24,
       "last_price": 500.94,
-      "stop": 439.3978,
-      "target_1R": 559.522,
-      "target_2R": 619.5841
+      "stop": 439.3986,
+      "target_1R": 559.5212,
+      "target_2R": 619.5824
     },
     {
       "symbol": "IBM",
@@ -124,9 +136,9 @@
       "bars_since_break": 31,
       "neckline": 277.3,
       "last_price": 284.475,
-      "stop": 259.0368,
-      "target_1R": 304.2432,
-      "target_2R": 326.8464
+      "stop": 259.036,
+      "target_1R": 304.244,
+      "target_2R": 326.848
     },
     {
       "symbol": "AMT",
@@ -136,9 +148,9 @@
       "bars_since_break": 31,
       "neckline": 197.005,
       "last_price": 203.87,
-      "stop": 185.731,
-      "target_1R": 212.239,
-      "target_2R": 225.493
+      "stop": 185.7309,
+      "target_1R": 212.2391,
+      "target_2R": 225.4931
     },
     {
       "symbol": "DG",
@@ -148,9 +160,9 @@
       "bars_since_break": 31,
       "neckline": 140.85,
       "last_price": 139.91,
-      "stop": 133.2911,
-      "target_1R": 150.2989,
-      "target_2R": 158.8028
+      "stop": 133.2905,
+      "target_1R": 150.2995,
+      "target_2R": 158.804
     }
   ],
   "triggered_today": [
@@ -160,9 +172,9 @@
       "sector_score": 3,
       "quality_score": 0.4883,
       "signal_price": 274.31,
-      "stop": 256.8458,
-      "target_1R": 291.2542,
-      "target_2R": 308.4584
+      "stop": 256.8466,
+      "target_1R": 291.2534,
+      "target_2R": 308.4568
     },
     {
       "symbol": "AMZN",
@@ -170,9 +182,9 @@
       "sector_score": 3,
       "quality_score": 0.4796,
       "signal_price": 274.31,
-      "stop": 261.5858,
-      "target_1R": 286.5142,
-      "target_2R": 298.9784
+      "stop": 261.5866,
+      "target_1R": 286.5134,
+      "target_2R": 298.9768
     }
   ],
   "new_entries": 0,
