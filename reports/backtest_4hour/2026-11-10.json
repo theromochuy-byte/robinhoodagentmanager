@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-10",
+  "new_entries": 1,
+  "closed_today": 0,
+  "open_count": 2,
+  "entries": [
+    {
+      "symbol": "TMO",
+      "type": "inverse_hns",
+      "neckline": 711.8545,
+      "stop": 649.6203,
+      "target_2R": 865.7395,
+      "risk_per_share": 72.0397,
+      "shares": 0.4164,
+      "break_time": "2026-11-09T18:30:00Z",
+      "bars_since_break": 2,
+      "in_pullback": true,
+      "last_close": 718.51,
+      "last_bar_time": "2026-11-10T18:30:00Z",
+      "scan_date": "2026-11-10",
+      "entry": 718.51,
+      "entry_time": "2026-11-10T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 5
+}

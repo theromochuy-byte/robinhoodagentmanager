@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-19",
+  "new_entries": 1,
+  "closed_today": 0,
+  "open_count": 3,
+  "entries": [
+    {
+      "symbol": "TGT",
+      "type": "inverse_hns",
+      "neckline": 166.49,
+      "stop": 148.9031,
+      "target_2R": 214.1139,
+      "risk_per_share": 21.7369,
+      "shares": 1.3801,
+      "break_time": "2026-11-18T14:30:00Z",
+      "bars_since_break": 3,
+      "in_pullback": true,
+      "last_close": 167.53,
+      "last_bar_time": "2026-11-19T18:30:00Z",
+      "scan_date": "2026-11-19",
+      "entry": 167.53,
+      "entry_time": "2026-11-19T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 0
+}

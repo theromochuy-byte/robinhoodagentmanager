@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-09",
+  "new_entries": 2,
+  "closed_today": 0,
+  "open_count": 12,
+  "entries": [
+    {
+      "symbol": "GE",
+      "type": "inverse_hns",
+      "neckline": 341.97,
+      "stop": 315.1328,
+      "target_2R": 401.9295,
+      "risk_per_share": 28.9322,
+      "shares": 1.0369,
+      "break_time": "2026-12-09T14:30:00Z",
+      "bars_since_break": 1,
+      "in_pullback": true,
+      "last_close": 346.09,
+      "last_bar_time": "2026-12-09T18:30:00Z",
+      "scan_date": "2026-12-09",
+      "entry": 346.09,
+      "entry_time": "2026-12-09T18:30:00Z",
+      "status": "open"
+    },
+    {
+      "symbol": "VZ",
+      "type": "inverse_hns",
+      "neckline": 48.02,
+      "stop": 45.2471,
+      "target_2R": 54.8408,
+      "risk_per_share": 3.1979,
+      "shares": 7.7407,
+      "break_time": "2026-12-04T14:30:00Z",
+      "bars_since_break": 7,
+      "in_pullback": true,
+      "last_close": 48.38,
+      "last_bar_time": "2026-12-09T18:30:00Z",
+      "scan_date": "2026-12-09",
+      "entry": 48.38,
+      "entry_time": "2026-12-09T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 6
+}

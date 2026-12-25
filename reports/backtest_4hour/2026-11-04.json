@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-04",
+  "new_entries": 1,
+  "closed_today": 0,
+  "open_count": 2,
+  "entries": [
+    {
+      "symbol": "PM",
+      "type": "inverse_hns",
+      "neckline": 210.45,
+      "stop": 195.4543,
+      "target_2R": 242.3315,
+      "risk_per_share": 15.6257,
+      "shares": 1.7766,
+      "break_time": "2026-11-04T14:30:00Z",
+      "bars_since_break": 1,
+      "in_pullback": true,
+      "last_close": 211.34,
+      "last_bar_time": "2026-11-04T18:30:00Z",
+      "scan_date": "2026-11-04",
+      "entry": 211.34,
+      "entry_time": "2026-11-04T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 6
+}

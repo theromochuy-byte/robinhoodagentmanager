@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-15",
+  "new_entries": 0,
+  "closed_today": 1,
+  "open_count": 11,
+  "entries": [],
+  "closed": [
+    {
+      "symbol": "SPGI",
+      "type": "inverse_hns",
+      "neckline": 476.82,
+      "stop": 445.228,
+      "target_2R": 540.3641,
+      "risk_per_share": 31.712,
+      "shares": 0.7863,
+      "break_time": "2026-12-08T14:30:00Z",
+      "bars_since_break": 1,
+      "in_pullback": true,
+      "last_close": 478.53,
+      "last_bar_time": "2026-12-08T18:30:00Z",
+      "scan_date": "2026-12-08",
+      "entry": 478.53,
+      "entry_time": "2026-12-08T18:30:00Z",
+      "status": "closed",
+      "max_price": 481.19,
+      "touched_1r": false,
+      "touched_2r": false,
+      "outcome": "loss",
+      "exit_price": 445.228,
+      "exit_time": "2026-12-15T14:30:00Z",
+      "pnl_per_share": -33.302,
+      "pnl_dollars": -26.19,
+      "r_multiple": -1.05,
+      "exit_reason": "stop",
+      "days_held": 6.83
+    }
+  ],
+  "watching_count": 3
+}

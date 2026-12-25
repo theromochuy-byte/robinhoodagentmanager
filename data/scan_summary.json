@@ -1,0 +1,211 @@
+{
+  "as_of": "2026-12-24T23:20:23.892471+00:00",
+  "scan_date": "2026-12-24",
+  "regime": {
+    "spy_ema20": "bull",
+    "vix": 14.55,
+    "high_vix": false
+  },
+  "sector_scores": {
+    "XLB": 3,
+    "XLC": 3,
+    "XLE": 3,
+    "XLF": 3,
+    "XLI": 3,
+    "XLK": 3,
+    "XLP": 3,
+    "XLRE": 3,
+    "XLU": 3,
+    "XLV": 3,
+    "XLY": 3
+  },
+  "watching": [
+    {
+      "symbol": "HCA",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.5054,
+      "bars_since_break": 2,
+      "neckline": 516.35,
+      "last_price": 515.99,
+      "stop": 482.135,
+      "target_1R": 551.125,
+      "target_2R": 585.6199
+    },
+    {
+      "symbol": "PANW",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.4907,
+      "bars_since_break": 3,
+      "neckline": 503.5,
+      "last_price": 500.94,
+      "stop": 470.9398,
+      "target_1R": 538.227,
+      "target_2R": 571.8706
+    },
+    {
+      "symbol": "DIS",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.3874,
+      "bars_since_break": 10,
+      "neckline": 134.39,
+      "last_price": 136.04,
+      "stop": 127.3282,
+      "target_1R": 141.9618,
+      "target_2R": 149.2786
+    },
+    {
+      "symbol": "NET",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.2011,
+      "bars_since_break": 24,
+      "neckline": 385.85,
+      "last_price": 395.93,
+      "stop": 359.2486,
+      "target_1R": 414.7514,
+      "target_2R": 442.5028
+    },
+    {
+      "symbol": "AMZN",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.2008,
+      "bars_since_break": 24,
+      "neckline": 267.0,
+      "last_price": 274.31,
+      "stop": 248.7929,
+      "target_1R": 287.9271,
+      "target_2R": 307.4942
+    },
+    {
+      "symbol": "VZ",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.1614,
+      "bars_since_break": 26,
+      "neckline": 49.56,
+      "last_price": 51.38,
+      "stop": 47.3245,
+      "target_1R": 51.8955,
+      "target_2R": 54.181
+    },
+    {
+      "symbol": "TMO",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.1379,
+      "bars_since_break": 29,
+      "neckline": 717.64,
+      "last_price": 727.68,
+      "stop": 659.2627,
+      "target_1R": 777.6373,
+      "target_2R": 836.8246
+    },
+    {
+      "symbol": "AMT",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.1158,
+      "bars_since_break": 31,
+      "neckline": 197.005,
+      "last_price": 203.87,
+      "stop": 178.7309,
+      "target_1R": 219.2391,
+      "target_2R": 239.4931
+    },
+    {
+      "symbol": "PANW",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.1129,
+      "bars_since_break": 31,
+      "neckline": 481.24,
+      "last_price": 500.94,
+      "stop": 439.3986,
+      "target_1R": 559.5212,
+      "target_2R": 619.5824
+    },
+    {
+      "symbol": "IBM",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.1024,
+      "bars_since_break": 31,
+      "neckline": 277.3,
+      "last_price": 284.475,
+      "stop": 259.036,
+      "target_1R": 304.244,
+      "target_2R": 326.848
+    },
+    {
+      "symbol": "AMT",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.0981,
+      "bars_since_break": 31,
+      "neckline": 197.005,
+      "last_price": 203.87,
+      "stop": 185.7309,
+      "target_1R": 212.2391,
+      "target_2R": 225.4931
+    },
+    {
+      "symbol": "DG",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.0963,
+      "bars_since_break": 31,
+      "neckline": 140.85,
+      "last_price": 139.91,
+      "stop": 133.2905,
+      "target_1R": 150.2995,
+      "target_2R": 158.804
+    }
+  ],
+  "triggered_today": [
+    {
+      "symbol": "AMZN",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.4883,
+      "signal_price": 274.31,
+      "stop": 256.8466,
+      "target_1R": 291.2534,
+      "target_2R": 308.4568
+    },
+    {
+      "symbol": "AMZN",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.4796,
+      "signal_price": 274.31,
+      "stop": 261.5866,
+      "target_1R": 286.5134,
+      "target_2R": 298.9768
+    }
+  ],
+  "new_entries": 0,
+  "skipped": [
+    {
+      "symbol": "AMZN",
+      "type": "inverse_hns",
+      "quality_score": 0.4883,
+      "skip_reason": "one_per_symbol"
+    },
+    {
+      "symbol": "AMZN",
+      "type": "cup_and_handle",
+      "quality_score": 0.4796,
+      "skip_reason": "one_per_symbol"
+    }
+  ],
+  "open_positions": 4,
+  "equity": {
+    "starting": 2500.0,
+    "in_use": 2081.21,
+    "available": 418.79
+  }
+}
