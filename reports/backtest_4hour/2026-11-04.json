@@ -2,15 +2,15 @@
   "date": "2026-11-04",
   "new_entries": 1,
   "closed_today": 0,
-  "open_count": 2,
+  "open_count": 1,
   "entries": [
     {
       "symbol": "PM",
       "type": "inverse_hns",
       "neckline": 210.45,
-      "stop": 195.4543,
-      "target_2R": 242.3315,
-      "risk_per_share": 15.6257,
+      "stop": 195.5797,
+      "target_2R": 242.0806,
+      "risk_per_share": 15.5003,
       "shares": 1.7766,
       "break_time": "2026-11-04T14:30:00Z",
       "bars_since_break": 1,
@@ -24,5 +24,5 @@
     }
   ],
   "closed": [],
-  "watching_count": 6
+  "watching_count": 5
 }
