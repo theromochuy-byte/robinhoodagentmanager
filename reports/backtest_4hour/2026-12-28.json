@@ -2,16 +2,16 @@
   "date": "2026-12-28",
   "new_entries": 2,
   "closed_today": 0,
-  "open_count": 22,
+  "open_count": 21,
   "entries": [
     {
       "symbol": "DG",
       "type": "inverse_hns",
       "neckline": 142.0,
-      "stop": 130.7087,
-      "target_2R": 164.9426,
-      "risk_per_share": 11.4113,
-      "shares": 2.629,
+      "stop": 130.7079,
+      "target_2R": 164.9442,
+      "risk_per_share": 11.4121,
+      "shares": 2.6288,
       "break_time": "2026-12-18T14:30:00Z",
       "bars_since_break": 10,
       "in_pullback": true,
@@ -26,9 +26,9 @@
       "symbol": "DLTR",
       "type": "inverse_hns",
       "neckline": 152.04,
-      "stop": 139.9138,
-      "target_2R": 178.5423,
-      "risk_per_share": 12.8762,
+      "stop": 139.9137,
+      "target_2R": 178.5426,
+      "risk_per_share": 12.8763,
       "shares": 2.3299,
       "break_time": "2026-12-28T14:30:00Z",
       "bars_since_break": 1,
@@ -42,5 +42,5 @@
     }
   ],
   "closed": [],
-  "watching_count": 5
+  "watching_count": 4
 }

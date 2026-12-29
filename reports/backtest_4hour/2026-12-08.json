@@ -8,9 +8,9 @@
       "symbol": "DHR",
       "type": "inverse_hns",
       "neckline": 232.6,
-      "stop": 217.4186,
-      "target_2R": 265.3928,
-      "risk_per_share": 15.9914,
+      "stop": 217.415,
+      "target_2R": 265.4,
+      "risk_per_share": 15.995,
       "shares": 1.6066,
       "break_time": "2026-12-07T14:30:00Z",
       "bars_since_break": 3,
@@ -26,9 +26,9 @@
       "symbol": "SPGI",
       "type": "inverse_hns",
       "neckline": 476.82,
-      "stop": 445.2409,
-      "target_2R": 540.3383,
-      "risk_per_share": 31.6991,
+      "stop": 445.2413,
+      "target_2R": 540.3373,
+      "risk_per_share": 31.6987,
       "shares": 0.7863,
       "break_time": "2026-12-08T14:30:00Z",
       "bars_since_break": 1,
@@ -42,5 +42,5 @@
     }
   ],
   "closed": [],
-  "watching_count": 5
+  "watching_count": 4
 }
