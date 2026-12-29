@@ -867,7 +867,7 @@
     "last_price": 234.69,
     "unrealized_pnl": 24.83,
     "touched_1r": false,
-    "checked_at": "2026-12-28T23:48:24.739077+00:00",
+    "checked_at": "2026-12-29T02:08:38.667450+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-18T00:32:24.510761+00:00",
     "retest_entry_price": 212.155,
@@ -878,8 +878,8 @@
     "retest_outcome": "pending",
     "retest_exit_r": 0.992,
     "progress_pct": 33.1,
-    "est_days_to_target": 15.8,
-    "days_held": 11.0
+    "est_days_to_target": 16.0,
+    "days_held": 11.1
   },
   {
     "symbol": "NET",
@@ -916,7 +916,7 @@
     "last_price": 393.82,
     "unrealized_pnl": 35.5,
     "touched_1r": false,
-    "checked_at": "2026-12-28T23:48:24.739077+00:00",
+    "checked_at": "2026-12-29T02:08:38.667450+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-18T00:32:24.510761+00:00",
     "retest_entry_price": 357.5,
@@ -927,8 +927,8 @@
     "retest_outcome": "pending",
     "retest_exit_r": 1.188,
     "progress_pct": 47.3,
-    "est_days_to_target": 8.7,
-    "days_held": 11.0
+    "est_days_to_target": 8.8,
+    "days_held": 11.1
   },
   {
     "symbol": "VZ",
@@ -965,7 +965,7 @@
     "last_price": 51.33,
     "unrealized_pnl": 15.22,
     "touched_1r": false,
-    "checked_at": "2026-12-28T23:48:24.739077+00:00",
+    "checked_at": "2026-12-29T02:08:38.667450+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-19T00:28:28.917496+00:00",
     "retest_entry_price": 49.56,
@@ -976,8 +976,8 @@
     "retest_outcome": "pending",
     "retest_exit_r": 0.792,
     "progress_pct": 29.2,
-    "est_days_to_target": 17.3,
-    "days_held": 10.0
+    "est_days_to_target": 17.4,
+    "days_held": 10.1
   },
   {
     "symbol": "AMZN",
@@ -1014,7 +1014,7 @@
     "last_price": 274.04,
     "unrealized_pnl": 10.25,
     "touched_1r": false,
-    "checked_at": "2026-12-28T23:48:24.739077+00:00",
+    "checked_at": "2026-12-29T02:08:38.667450+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-22T01:10:47.207860+00:00",
     "retest_entry_price": 267.0,
@@ -1025,7 +1025,7 @@
     "retest_outcome": "pending",
     "retest_exit_r": 0.387,
     "progress_pct": 14.1,
-    "est_days_to_target": 30.1,
-    "days_held": 6.9
+    "est_days_to_target": 30.5,
+    "days_held": 7.0
   }
 ]
