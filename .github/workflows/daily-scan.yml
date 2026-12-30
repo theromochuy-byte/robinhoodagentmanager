@@ -41,15 +41,18 @@ jobs:
       - name: Determine run mode
         id: mode
         run: |
+          # Scheduled runs often start hours late, so the mode comes from which cron fired,
+          # not from the clock.
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
           else
-            HHMM=$(date -u +%H%M)
-            if   [ "$HHMM" -lt "1500" ]; then echo "mode=morning" >> $GITHUB_OUTPUT
-            elif [ "$HHMM" -lt "1900" ]; then echo "mode=midday"  >> $GITHUB_OUTPUT
-            else                               echo "mode=evening" >> $GITHUB_OUTPUT
-            fi
+            case "${{ github.event.schedule }}" in
+              '15 14 * * 1-5') echo "mode=morning" >> $GITHUB_OUTPUT ;;
+              '0 19 * * 1-5')  echo "mode=midday"  >> $GITHUB_OUTPUT ;;
+              *)               echo "mode=evening" >> $GITHUB_OUTPUT ;;
+            esac
           fi
+          echo "Triggered by: ${{ github.event_name }} '${{ github.event.schedule }}'"
 
       - name: Configure git identity
         run: |

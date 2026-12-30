@@ -197,10 +197,12 @@ def check_pending_fills(trades: list, now: datetime) -> None:
         if sig:
             dt = datetime.fromisoformat(sig.replace("Z", "+00:00"))
             age_h = (now - dt).total_seconds() / 3600
-            level = FAIL if age_h > 13 else WARN
+            # Fills happen at the next session's open, so a Friday signal waits for Monday.
+            level = FAIL if age_h > 80 else WARN
             check(level, "Pending",
                   f"{sym}: pending_fill for {age_h:.1f}h — "
-                  + ("resolve_pending_fills() may have not run" if age_h > 13 else "ok if signal was tonight"))
+                  + ("next-session fill has not happened; check runs and daily data" if age_h > 80
+                     else "waiting for the next session's open"))
         else:
             check(WARN, "Pending", f"{sym}: pending_fill with no signal_time")
 

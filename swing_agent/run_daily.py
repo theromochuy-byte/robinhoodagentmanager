@@ -91,15 +91,36 @@ from swing_agent.config import (
 # Pending-fill resolver — morning step, runs before check_exits
 # ---------------------------------------------------------------------------
 
-def resolve_pending_fills(quotes: dict[str, float]) -> list[dict]:
-    """Convert pending_fill trades to entered using today's opening quote.
+def _next_session_open(sym: str, signal_time: str) -> tuple[str, float] | None:
+    """(date, open) of the first daily bar after the signal's session, or None if that
+    session has not opened yet. Reads data/<SYM>_day.json, which every data refresh rewrites."""
+    from swing_agent.dataio import bars_to_df
+    path = DATA / f"{sym}_day.json"
+    if not path.exists() or not signal_time:
+        return None
+    try:
+        d = bars_to_df(json.loads(path.read_text()), sym)
+    except Exception as e:
+        print(f"  WARNING: {sym} daily bars unreadable for fill: {e}", file=sys.stderr)
+        return None
+    later = d[d["begins_at"].str[:10] > signal_time[:10]]
+    if later.empty:
+        return None
+    bar = later.iloc[0]
+    return str(bar["begins_at"])[:10], float(bar["open"])
 
-    Evening scanner logs triggers as pending_fill with signal_price (the 4H
-    close). This function runs at morning open and fills at the first live
-    quote, which is the price you'd actually have paid. Risk parameters are
-    recomputed from the real fill price; the stop level is unchanged.
 
-    Trades that gap through their stop overnight are voided rather than filled.
+def resolve_pending_fills(quotes: dict[str, float] | None = None) -> list[dict]:
+    """Convert pending_fill trades to entered at the next session's opening price.
+
+    The scanner logs triggers as pending_fill with signal_price (the bar close that
+    triggered). The fill is the open of the first trading session after the signal's
+    session, read from the refreshed daily bars, so a late or skipped scheduled run
+    still fills at the price a market-on-open order would have got. Until that session
+    has opened, the trade stays pending. Risk parameters are recomputed from the fill;
+    the stop level is unchanged. Trades that open at or below their stop are voided.
+
+    quotes is unused and kept only so older callers keep working.
 
     Returns list of newly-filled trades (status changed to entered this run).
     """
@@ -112,9 +133,11 @@ def resolve_pending_fills(quotes: dict[str, float]) -> list[dict]:
             continue
 
         sym = t["symbol"]
-        price = quotes.get(sym)
-        if price is None:
-            continue  # no quote yet — leave pending
+        nxt = _next_session_open(sym, t.get("signal_time", ""))
+        if nxt is None:
+            continue  # next session has not opened yet — leave pending
+        session_date, price = nxt
+        session_open_time = f"{session_date}T14:30:00+00:00"
 
         stop = t["stop"]  # absolute level from pattern, does not change
         signal_price = t.get("signal_price", price)
@@ -125,8 +148,9 @@ def resolve_pending_fills(quotes: dict[str, float]) -> list[dict]:
             t["void_reason"] = "gapped_through_stop"
             t["fill_price"] = price
             t["fill_time"] = now
+            t["fill_session"] = session_date
             t["fill_slip"] = round(price - signal_price, 4)
-            print(f"  [Fill] {sym} VOIDED — opened at {price:.2f}, below stop {stop:.2f}")
+            print(f"  [Fill] {sym} VOIDED — opened at {price:.2f} on {session_date}, below stop {stop:.2f}")
             continue
 
         risk = price - stop
@@ -140,7 +164,9 @@ def resolve_pending_fills(quotes: dict[str, float]) -> list[dict]:
 
         t["status"] = "entered"
         t["entry"] = round(price, 4)
-        t["entry_time"] = now
+        t["entry_time"] = session_open_time
+        t["fill_time"] = now
+        t["fill_session"] = session_date
         t["fill_slip"] = fill_slip
         t["fill_slip_pct"] = slip_pct
         t["risk_per_share"] = round(risk, 4)
@@ -151,7 +177,7 @@ def resolve_pending_fills(quotes: dict[str, float]) -> list[dict]:
         t["shares"] = round(shares, 4)
 
         direction = "gap-up" if fill_slip > 0 else "gap-down" if fill_slip < 0 else "flat"
-        print(f"  [Fill] {sym} filled at {price:.2f}  "
+        print(f"  [Fill] {sym} filled at {session_date} open {price:.2f}  "
               f"signal={signal_price:.2f}  slip={fill_slip:+.2f} ({slip_pct:+.2f}%)  [{direction}]")
         filled.append(t)
 
@@ -743,7 +769,9 @@ _NYSE_HOLIDAYS = {
 
 
 def _is_market_holiday(d: date | None = None) -> bool:
-    return str(d or date.today()) in _NYSE_HOLIDAYS
+    # New York date, so a late evening run that lands after midnight UTC is judged by its trading day.
+    from zoneinfo import ZoneInfo
+    return str(d or datetime.now(ZoneInfo("America/New_York")).date()) in _NYSE_HOLIDAYS
 
 
 if __name__ == "__main__":
@@ -758,7 +786,7 @@ if __name__ == "__main__":
         sys.exit(1)
 
     if _is_market_holiday():
-        print(f"Market holiday ({date.today()}) — skipping run.")
+        print("Market holiday (New York date) — skipping run.")
         sys.exit(0)
 
     from swing_agent.fetch_yf import _load_open_symbols, fetch_quotes
@@ -779,15 +807,14 @@ if __name__ == "__main__":
         print(f"  Fetching live quotes for {len(open_syms)} open symbols...")
         quotes = fetch_quotes(open_syms)
 
-    # Morning/midday: resolve pending fills at the opening quote BEFORE exit check.
-    # Evening scanner does not fill — it only creates pending_fill records.
-    if mode in ("morning", "midday"):
-        print("=== RESOLVE PENDING FILLS ===")
-        newly_filled = resolve_pending_fills(quotes)
-        if newly_filled:
-            print(f"  {len(newly_filled)} position(s) filled at open.")
-        else:
-            print("  No pending fills.")
+    # Resolve pending fills BEFORE the exit check, every run: a fill only happens at the
+    # open of a session after the signal, so it is safe whenever the run lands.
+    print("=== RESOLVE PENDING FILLS ===")
+    newly_filled = resolve_pending_fills()
+    if newly_filled:
+        print(f"  {len(newly_filled)} position(s) filled at open.")
+    else:
+        print("  No pending fills.")
 
     if open_syms:
         # Fetch intraday highs for milestone detection (1R/2R touch via wick)
