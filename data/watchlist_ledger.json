@@ -10986,6 +10986,11 @@
         "time": "2026-12-29T21:11:22.304004+00:00",
         "price": 135.49,
         "note": "update"
+      },
+      {
+        "time": "2026-12-30T20:46:02.381983+00:00",
+        "price": 134.95,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -10995,10 +11000,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.2068,
-    "bars_since_break": 23,
+    "quality_score": 0.1096,
+    "bars_since_break": 30,
     "sector_score": 3,
-    "last_seen": "2026-12-29T21:11:22.304004+00:00",
+    "last_seen": "2026-12-30T20:46:02.381983+00:00",
     "skip_reason": null
   },
   {
@@ -11038,6 +11043,11 @@
         "time": "2026-12-29T21:11:22.304004+00:00",
         "price": 507.74,
         "note": "update"
+      },
+      {
+        "time": "2026-12-30T20:46:02.381983+00:00",
+        "price": 523.5,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -11047,11 +11057,11 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.3101,
-    "bars_since_break": 16,
+    "quality_score": 0.2129,
+    "bars_since_break": 23,
     "sector_score": 3,
-    "last_seen": "2026-12-29T21:11:22.304004+00:00",
-    "skip_reason": null
+    "last_seen": "2026-12-30T20:46:02.381983+00:00",
+    "skip_reason": "low_quality"
   },
   {
     "id": "HCA__inverse_hns__2026-12-24T15:30:00Z",
@@ -11122,6 +11132,11 @@
         "time": "2026-12-29T21:11:22.304004+00:00",
         "price": 274.01,
         "note": "update"
+      },
+      {
+        "time": "2026-12-30T20:46:02.381983+00:00",
+        "price": 271.37,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -11131,11 +11146,11 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.3078,
-    "bars_since_break": 16,
+    "quality_score": 0.2105,
+    "bars_since_break": 23,
     "sector_score": 3,
-    "last_seen": "2026-12-29T21:11:22.304004+00:00",
-    "skip_reason": "low_quality"
+    "last_seen": "2026-12-30T20:46:02.381983+00:00",
+    "skip_reason": null
   },
   {
     "id": "AMZN__cup_and_handle__2026-12-24T14:30:00Z",
@@ -11164,6 +11179,11 @@
         "time": "2026-12-29T21:11:22.304004+00:00",
         "price": 274.01,
         "note": "update"
+      },
+      {
+        "time": "2026-12-30T20:46:02.381983+00:00",
+        "price": 271.37,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -11173,11 +11193,11 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.2991,
-    "bars_since_break": 16,
+    "quality_score": 0.2019,
+    "bars_since_break": 23,
     "sector_score": 3,
-    "last_seen": "2026-12-29T21:11:22.304004+00:00",
-    "skip_reason": "low_quality"
+    "last_seen": "2026-12-30T20:46:02.381983+00:00",
+    "skip_reason": null
   },
   {
     "id": "ZS__cup_and_handle__2026-12-24T14:30:00Z",
@@ -11206,6 +11226,11 @@
         "time": "2026-12-29T21:11:22.304004+00:00",
         "price": 293.74,
         "note": "update"
+      },
+      {
+        "time": "2026-12-30T20:46:02.381983+00:00",
+        "price": 305.79,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -11215,10 +11240,10 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.3047,
-    "bars_since_break": 16,
+    "quality_score": 0.2075,
+    "bars_since_break": 23,
     "sector_score": 3,
-    "last_seen": "2026-12-29T21:11:22.304004+00:00",
+    "last_seen": "2026-12-30T20:46:02.381983+00:00",
     "skip_reason": "low_quality"
   },
   {
@@ -11248,6 +11273,11 @@
         "time": "2026-12-29T21:11:22.304004+00:00",
         "price": 143.96,
         "note": "update"
+      },
+      {
+        "time": "2026-12-30T20:46:02.381983+00:00",
+        "price": 142.205,
+        "note": "update"
       }
     ],
     "trigger_time": null,
@@ -11257,10 +11287,84 @@
     "outcome": null,
     "elapsed_watching_hours": null,
     "elapsed_total_hours": null,
-    "quality_score": 0.4125,
-    "bars_since_break": 8,
+    "quality_score": 0.3153,
+    "bars_since_break": 15,
     "sector_score": 3,
-    "last_seen": "2026-12-29T21:11:22.304004+00:00",
+    "last_seen": "2026-12-30T20:46:02.381983+00:00",
+    "skip_reason": null
+  },
+  {
+    "id": "ZS__cup_and_handle__2026-12-29T15:30:00Z",
+    "symbol": "ZS",
+    "type": "cup_and_handle",
+    "neckline": 293.5,
+    "break_time": "2026-12-29T15:30:00Z",
+    "first_seen": "2026-12-30T20:46:02.381983+00:00",
+    "status": "watching",
+    "suggested_entry": 293.5,
+    "suggested_entry_zone": [
+      292.0325,
+      294.9675
+    ],
+    "stop": 274.2565,
+    "target_1R": 318.3035,
+    "target_2R": 340.327,
+    "risk_per_share": 22.0235,
+    "price_history": [
+      {
+        "time": "2026-12-30T20:46:02.381983+00:00",
+        "price": 305.79,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.3661,
+    "bars_since_break": 12,
+    "sector_score": 3,
+    "last_seen": "2026-12-30T20:46:02.381983+00:00",
+    "skip_reason": "low_quality"
+  },
+  {
+    "id": "PLTR__inverse_hns__2026-12-30T14:30:00Z",
+    "symbol": "PLTR",
+    "type": "inverse_hns",
+    "neckline": 212.9399,
+    "break_time": "2026-12-30T14:30:00Z",
+    "first_seen": "2026-12-30T20:46:02.381983+00:00",
+    "status": "watching",
+    "suggested_entry": 212.9399,
+    "suggested_entry_zone": [
+      211.8752,
+      214.0046
+    ],
+    "stop": 193.708,
+    "target_1R": 234.642,
+    "target_2R": 255.109,
+    "risk_per_share": 20.467,
+    "price_history": [
+      {
+        "time": "2026-12-30T20:46:02.381983+00:00",
+        "price": 212.65,
+        "note": "first_seen"
+      }
+    ],
+    "trigger_time": null,
+    "trigger_price": null,
+    "close_time": null,
+    "close_price": null,
+    "outcome": null,
+    "elapsed_watching_hours": null,
+    "elapsed_total_hours": null,
+    "quality_score": 0.4618,
+    "bars_since_break": 6,
+    "sector_score": 3,
+    "last_seen": "2026-12-30T20:46:02.381983+00:00",
     "skip_reason": null
   }
 ]

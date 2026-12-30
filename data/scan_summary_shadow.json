@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-29T21:11:22.529520+00:00",
-  "scan_date": "2026-12-29",
+  "as_of": "2026-12-30T20:46:02.779381+00:00",
+  "scan_date": "2026-12-30",
   "regime": {
     "spy_ema20": "bull",
     "vix": 14.55,
@@ -19,7 +19,20 @@
     "XLV": 3,
     "XLY": 3
   },
-  "watching": [],
+  "watching": [
+    {
+      "symbol": "PLTR",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.4618,
+      "bars_since_break": 6,
+      "neckline": 212.9399,
+      "last_price": 212.65,
+      "stop": 193.708,
+      "target_1R": 234.642,
+      "target_2R": 255.109
+    }
+  ],
   "triggered_today": [],
   "new_entries": 0,
   "skipped": [],
