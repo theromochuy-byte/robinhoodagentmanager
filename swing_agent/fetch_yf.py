@@ -172,15 +172,15 @@ def fetch_4hour(symbols: list[str]) -> dict[str, list[dict]]:
     return results
 
 
-def fetch_intraday_highs(symbols: list[str]) -> dict[str, float]:
-    """Return {symbol: today_session_high} using yfinance 30-minute bars.
+def fetch_intraday_session(symbols: list[str]) -> dict[str, dict[str, float]]:
+    """Return {symbol: {"open", "high", "low"}} for today's session from yfinance 30-minute bars.
 
-    Used exclusively for milestone detection (1R/2R touch via intraday wick).
-    Falls back silently per symbol on any error.
+    The high drives 1R milestone detection, the low and open drive resting-stop fills and
+    shadow retest detection. Symbols that fail are left out.
     """
     import yfinance as yf
     import pandas as pd
-    highs = {}
+    out = {}
     for sym in symbols:
         try:
             df = yf.download(sym, period="1d", interval="30m",
@@ -189,37 +189,13 @@ def fetch_intraday_highs(symbols: list[str]) -> dict[str, float]:
                 continue
             if isinstance(df.columns, pd.MultiIndex):
                 df.columns = df.columns.get_level_values(0)
-            day_high = float(df["High"].max())
-            if day_high and day_high == day_high:  # guard NaN
-                highs[sym] = round(day_high, 4)
+            vals = {"open": float(df["Open"].iloc[0]), "high": float(df["High"].max()),
+                    "low": float(df["Low"].min())}
+            if all(v == v and v > 0 for v in vals.values()):  # guard NaN / zero
+                out[sym] = {k: round(v, 4) for k, v in vals.items()}
         except Exception as e:
-            print(f"  WARNING: {sym} intraday high failed: {e}", file=sys.stderr)
-    return highs
-
-
-def fetch_intraday_lows(symbols: list[str]) -> dict[str, float]:
-    """Return {symbol: today_session_low} using yfinance 30-minute bars.
-
-    Used for shadow retest detection (did price touch the neckline intraday?).
-    Falls back silently per symbol on any error.
-    """
-    import yfinance as yf
-    import pandas as pd
-    lows = {}
-    for sym in symbols:
-        try:
-            df = yf.download(sym, period="1d", interval="30m",
-                             auto_adjust=True, progress=False)
-            if df is None or df.empty:
-                continue
-            if isinstance(df.columns, pd.MultiIndex):
-                df.columns = df.columns.get_level_values(0)
-            day_low = float(df["Low"].min())
-            if day_low and day_low == day_low:  # guard NaN
-                lows[sym] = round(day_low, 4)
-        except Exception as e:
-            print(f"  WARNING: {sym} intraday low failed: {e}", file=sys.stderr)
-    return lows
+            print(f"  WARNING: {sym} intraday session fetch failed: {e}", file=sys.stderr)
+    return out
 
 
 def fetch_quotes(symbols: list[str]) -> dict[str, float]:

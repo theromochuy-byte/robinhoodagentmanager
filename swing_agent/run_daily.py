@@ -66,36 +66,15 @@ def full_refresh() -> None:
 # Exit checker — applies closing quotes to open positions
 # ---------------------------------------------------------------------------
 
-def _fetch_intraday_highs(symbols: list[str]) -> dict[str, float]:
-    """Fetch today's session high for each symbol via yfinance 30-minute bars.
-
-    Used solely for 1R/2R milestone detection — catches intraday wicks that
-    close back below the milestone level before end of day.
-    Falls back to an empty dict per symbol on any error.
-    """
+def _fetch_intraday_session(symbols: list[str]) -> dict[str, dict[str, float]]:
+    """Fetch today's session open/high/low per symbol; empty dict on failure."""
     if not symbols:
         return {}
     try:
-        from swing_agent.fetch_yf import fetch_intraday_highs
-        return fetch_intraday_highs(symbols)
+        from swing_agent.fetch_yf import fetch_intraday_session
+        return fetch_intraday_session(symbols)
     except Exception as e:
-        print(f"  WARNING: intraday highs fetch failed: {e}", file=sys.stderr)
-        return {}
-
-
-def _fetch_intraday_lows(symbols: list[str]) -> dict[str, float]:
-    """Fetch today's session low for each symbol via yfinance 30-minute bars.
-
-    Used for shadow retest detection (did price touch the neckline intraday?).
-    Falls back to an empty dict per symbol on any error.
-    """
-    if not symbols:
-        return {}
-    try:
-        from swing_agent.fetch_yf import fetch_intraday_lows
-        return fetch_intraday_lows(symbols)
-    except Exception as e:
-        print(f"  WARNING: intraday lows fetch failed: {e}", file=sys.stderr)
+        print(f"  WARNING: intraday session fetch failed: {e}", file=sys.stderr)
         return {}
 
 
@@ -227,6 +206,7 @@ def check_exits(
     quotes: dict[str, float],
     intraday_highs: dict[str, float] | None = None,
     intraday_lows: dict[str, float] | None = None,
+    session_opens: dict[str, float] | None = None,
 ) -> tuple[list[dict], list[dict], list[dict]]:
     """Check open positions against quotes. Returns (closes, still_open, newly_partial).
 
@@ -242,15 +222,19 @@ def check_exits(
       Before 1R: original stop
       After partial exit: entry + BREAKEVEN_BUFFER_R * risk  (not entry — small buffer)
 
-    intraday_highs: optional {symbol: today_high} used solely for milestone
-    detection (touched_1r). Exit decisions always use the closing quote so stops
-    are not triggered by intraday wicks.
-    intraday_lows: optional {symbol: today_low} used for shadow retest detection.
+    intraday_highs: optional {symbol: today_high} used for milestone detection (touched_1r).
+    intraday_lows / session_opens: optional {symbol: today_low / today_open}. Stops act like
+    resting stop orders: if today's low crossed the effective stop, the exit fills at the stop,
+    or at today's open when the stock opened below it (a gap). Without a low, the current
+    quote decides, as before. A breakeven stop raised today is checked against the quote
+    only, since today's low may predate the raise.
     """
     if intraday_highs is None:
         intraday_highs = {}
     if intraday_lows is None:
         intraday_lows = {}
+    if session_opens is None:
+        session_opens = {}
 
     trades  = _load_ledger()
     closes  = []
@@ -287,9 +271,13 @@ def check_exits(
             newly_touched_1r = True
             t["touched_1r"]  = True
 
+        low_today = intraday_lows.get(sym)
+        stop_crossed_today = low_today is not None and low_today <= stop
+
         # Fast-loss quick exit: close early if down >= FAST_LOSS_R within
         # FAST_LOSS_DAYS trading days and 1R has never been touched.
-        if FAST_LOSS_R < 0 and not touched_1r and not partial_exit_done:
+        # A stop crossed today takes precedence and fills at the stop below.
+        if FAST_LOSS_R < 0 and not touched_1r and not partial_exit_done and not stop_crossed_today:
             entry_time_str = t.get("entry_time", "")
             try:
                 entry_dt   = datetime.fromisoformat(entry_time_str.replace("Z", "+00:00"))
@@ -337,16 +325,31 @@ def check_exits(
         # Effective stop: buffer level after partial exit, original stop before.
         effective_stop = be_stop if partial_exit_done else stop
 
-        if price <= effective_stop:
+        # Resting-stop fill: did today's low cross the stop? A breakeven stop raised
+        # today (or this run) is judged on the quote only.
+        be_raised_today = partial_exit_done and (
+            t.get("stop_moved_to_be_at", "")[:10] == now[:10]
+        )
+        low_crossed = (low_today is not None and not be_raised_today
+                       and low_today <= effective_stop)
+
+        if low_crossed or price <= effective_stop:
             if partial_exit_done:
                 outcome     = "partial_win"
                 exit_reason = "be_stop"
             else:
                 outcome     = "stopped"
                 exit_reason = "stop"
-            remaining_pnl     = round((price - entry) * t.get("shares", 0), 2)
+            open_today = session_opens.get(sym)
+            if low_crossed and open_today is not None and open_today <= effective_stop:
+                fill, t["stop_fill"] = open_today, "gap_open"
+            elif low_crossed:
+                fill, t["stop_fill"] = effective_stop, "resting"
+            else:
+                fill, t["stop_fill"] = price, "quote"
+            remaining_pnl     = round((fill - entry) * t.get("shares", 0), 2)
             t["status"]       = outcome
-            t["exit_price"]   = price
+            t["exit_price"]   = round(fill, 4)
             t["exit_reason"]  = exit_reason
             t["exit_time"]    = now
             t["realized_pnl"] = round(t.get("partial_exit_pnl", 0.0) + remaining_pnl, 2)
@@ -789,10 +792,12 @@ if __name__ == "__main__":
     if open_syms:
         # Fetch intraday highs for milestone detection (1R/2R touch via wick)
         # and intraday lows for shadow retest detection (neckline touch)
-        intraday_highs = _fetch_intraday_highs(open_syms)
-        intraday_lows  = _fetch_intraday_lows(open_syms)
+        session = _fetch_intraday_session(open_syms)
+        intraday_highs = {s: v["high"] for s, v in session.items()}
+        intraday_lows  = {s: v["low"] for s, v in session.items()}
+        session_opens  = {s: v["open"] for s, v in session.items()}
 
-        closes, _, newly_at_be = check_exits(quotes, intraday_highs, intraday_lows)
+        closes, _, newly_at_be = check_exits(quotes, intraday_highs, intraday_lows, session_opens)
         if closes:
             print(f"  {len(closes)} positions closed.")
         if newly_at_be:
