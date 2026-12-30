@@ -864,10 +864,10 @@
     "fill_slip_pct": -0.02,
     "target_1_5R": 265.0309,
     "target_3R": 310.3918,
-    "last_price": 232.73,
-    "unrealized_pnl": 21.59,
+    "last_price": 232.72,
+    "unrealized_pnl": 21.58,
     "touched_1r": false,
-    "checked_at": "2026-12-29T21:11:15.790660+00:00",
+    "checked_at": "2026-12-30T00:02:59.495435+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-18T00:32:24.510761+00:00",
     "retest_entry_price": 212.155,
@@ -878,8 +878,8 @@
     "retest_outcome": "pending",
     "retest_exit_r": 0.905,
     "progress_pct": 28.8,
-    "est_days_to_target": 21.0,
-    "days_held": 11.9
+    "est_days_to_target": 21.2,
+    "days_held": 12.0
   },
   {
     "symbol": "NET",
@@ -913,10 +913,10 @@
     "fill_slip_pct": -0.05,
     "target_1_5R": 424.7147,
     "target_3R": 483.3794,
-    "last_price": 397.475,
-    "unrealized_pnl": 40.18,
+    "last_price": 397.54,
+    "unrealized_pnl": 40.26,
     "touched_1r": false,
-    "checked_at": "2026-12-29T21:11:15.790660+00:00",
+    "checked_at": "2026-12-30T00:02:59.495435+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-18T00:32:24.510761+00:00",
     "retest_entry_price": 357.5,
@@ -925,10 +925,10 @@
     "retest_1r": 388.0598,
     "retest_1_5r": 403.3397,
     "retest_outcome": "pending",
-    "retest_exit_r": 1.308,
-    "progress_pct": 53.6,
-    "est_days_to_target": 7.3,
-    "days_held": 11.9
+    "retest_exit_r": 1.31,
+    "progress_pct": 53.7,
+    "est_days_to_target": 7.4,
+    "days_held": 12.0
   },
   {
     "symbol": "VZ",
@@ -965,7 +965,7 @@
     "last_price": 51.45,
     "unrealized_pnl": 16.71,
     "touched_1r": false,
-    "checked_at": "2026-12-29T21:11:15.790660+00:00",
+    "checked_at": "2026-12-30T00:02:59.495435+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-19T00:28:28.917496+00:00",
     "retest_entry_price": 49.56,
@@ -976,8 +976,8 @@
     "retest_outcome": "pending",
     "retest_exit_r": 0.845,
     "progress_pct": 32.1,
-    "est_days_to_target": 16.4,
-    "days_held": 10.9
+    "est_days_to_target": 16.6,
+    "days_held": 11.0
   },
   {
     "symbol": "AMZN",
@@ -1014,7 +1014,7 @@
     "last_price": 273.99,
     "unrealized_pnl": 10.13,
     "touched_1r": false,
-    "checked_at": "2026-12-29T21:11:15.790660+00:00",
+    "checked_at": "2026-12-30T00:02:59.495435+00:00",
     "retest_detected": true,
     "retest_date": "2026-12-22T01:10:47.207860+00:00",
     "retest_entry_price": 267.0,
@@ -1025,7 +1025,7 @@
     "retest_outcome": "pending",
     "retest_exit_r": 0.384,
     "progress_pct": 14.0,
-    "est_days_to_target": 34.4,
-    "days_held": 7.8
+    "est_days_to_target": 34.9,
+    "days_held": 8.0
   }
 ]
