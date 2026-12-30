@@ -1,0 +1,129 @@
+{
+  "as_of": "2026-12-30T20:46:02.393705+00:00",
+  "scan_date": "2026-12-30",
+  "regime": {
+    "spy_ema20": "bull",
+    "vix": 14.55,
+    "high_vix": false
+  },
+  "sector_scores": {
+    "XLB": 3,
+    "XLC": 3,
+    "XLE": 3,
+    "XLF": 3,
+    "XLI": 3,
+    "XLK": 3,
+    "XLP": 3,
+    "XLRE": 3,
+    "XLU": 3,
+    "XLV": 3,
+    "XLY": 3
+  },
+  "watching": [
+    {
+      "symbol": "PLTR",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.4618,
+      "bars_since_break": 6,
+      "neckline": 212.9399,
+      "last_price": 212.65,
+      "stop": 193.708,
+      "target_1R": 234.642,
+      "target_2R": 255.109
+    },
+    {
+      "symbol": "ZS",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.3661,
+      "bars_since_break": 12,
+      "neckline": 293.5,
+      "last_price": 305.79,
+      "stop": 274.2565,
+      "target_1R": 318.3035,
+      "target_2R": 340.327
+    },
+    {
+      "symbol": "DG",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.3153,
+      "bars_since_break": 15,
+      "neckline": 144.2125,
+      "last_price": 142.205,
+      "stop": 137.3947,
+      "target_1R": 152.3653,
+      "target_2R": 159.8506
+    },
+    {
+      "symbol": "PANW",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.2129,
+      "bars_since_break": 23,
+      "neckline": 503.5,
+      "last_price": 523.5,
+      "stop": 470.9397,
+      "target_1R": 538.2271,
+      "target_2R": 571.8708
+    },
+    {
+      "symbol": "AMZN",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.2105,
+      "bars_since_break": 23,
+      "neckline": 273.23,
+      "last_price": 271.37,
+      "stop": 256.8458,
+      "target_1R": 291.2542,
+      "target_2R": 308.4584
+    },
+    {
+      "symbol": "ZS",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.2075,
+      "bars_since_break": 23,
+      "neckline": 290.28,
+      "last_price": 305.79,
+      "stop": 274.66,
+      "target_1R": 310.34,
+      "target_2R": 328.18
+    },
+    {
+      "symbol": "AMZN",
+      "type": "cup_and_handle",
+      "sector_score": 3,
+      "quality_score": 0.2019,
+      "bars_since_break": 23,
+      "neckline": 273.23,
+      "last_price": 271.37,
+      "stop": 261.5858,
+      "target_1R": 286.5142,
+      "target_2R": 298.9784
+    },
+    {
+      "symbol": "DIS",
+      "type": "inverse_hns",
+      "sector_score": 3,
+      "quality_score": 0.1096,
+      "bars_since_break": 30,
+      "neckline": 134.39,
+      "last_price": 134.95,
+      "stop": 127.3281,
+      "target_1R": 141.9619,
+      "target_2R": 149.2788
+    }
+  ],
+  "triggered_today": [],
+  "new_entries": 0,
+  "skipped": [],
+  "open_positions": 4,
+  "equity": {
+    "starting": 2500.0,
+    "in_use": 1847.23,
+    "available": 652.77
+  }
+}

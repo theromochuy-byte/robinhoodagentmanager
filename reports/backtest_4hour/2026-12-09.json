@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-09",
+  "new_entries": 1,
+  "closed_today": 0,
+  "open_count": 10,
+  "entries": [
+    {
+      "symbol": "GE",
+      "type": "inverse_hns",
+      "neckline": 341.97,
+      "stop": 315.13,
+      "target_2R": 401.935,
+      "risk_per_share": 28.935,
+      "shares": 1.0368,
+      "break_time": "2026-12-09T14:30:00Z",
+      "bars_since_break": 1,
+      "in_pullback": true,
+      "last_close": 346.09,
+      "last_bar_time": "2026-12-09T18:30:00Z",
+      "scan_date": "2026-12-09",
+      "entry": 346.09,
+      "entry_time": "2026-12-09T18:30:00Z",
+      "status": "open"
+    }
+  ],
+  "closed": [],
+  "watching_count": 6
+}

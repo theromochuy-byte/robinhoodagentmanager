@@ -2,11 +2,11 @@ name: Daily Market Scan
 
 on:
   schedule:
-    # All times UTC. ET = UTC-5 (EST Nov-Mar) / UTC-4 (EDT Mar-Nov).
-    # Houston is CT = UTC-6 (CST) / UTC-5 (CDT). Market 8:30-3:00 PM CT.
-    - cron: '15 13 * * 1-5'   # 8:15 AM CT (EDT)  — pre-open refresh + scan
-    - cron: '0 18 * * 1-5'    # 12:00 PM CT (EDT) — midday exit check
-    - cron: '15 20 * * 1-5'   # 3:15 PM CT (EDT)  — post-close scan + commit
+    # All times UTC. CT = UTC-6 (CST, Nov-Mar) / UTC-5 (CDT, Mar-Nov).
+    # Crons use CST (UTC-6) so they are correct in winter; CDT they fire 1h early (fine).
+    - cron: '15 14 * * 1-5'   # 8:15 AM CST / 9:15 AM CDT  — pre-open refresh + scan
+    - cron: '0 19 * * 1-5'    # 1:00 PM CST / 2:00 PM CDT  — midday exit check
+    - cron: '15 21 * * 1-5'   # 3:15 PM CST / 4:15 PM CDT  — post-close scan + commit
   workflow_dispatch:
     inputs:
       mode:
@@ -41,15 +41,18 @@ jobs:
       - name: Determine run mode
         id: mode
         run: |
+          # Scheduled runs often start hours late, so the mode comes from which cron fired,
+          # not from the clock.
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "mode=${{ github.event.inputs.mode }}" >> $GITHUB_OUTPUT
           else
-            HHMM=$(date -u +%H%M)
-            if   [ "$HHMM" -lt "1500" ]; then echo "mode=morning" >> $GITHUB_OUTPUT
-            elif [ "$HHMM" -lt "1900" ]; then echo "mode=midday"  >> $GITHUB_OUTPUT
-            else                               echo "mode=evening" >> $GITHUB_OUTPUT
-            fi
+            case "${{ github.event.schedule }}" in
+              '15 14 * * 1-5') echo "mode=morning" >> $GITHUB_OUTPUT ;;
+              '0 19 * * 1-5')  echo "mode=midday"  >> $GITHUB_OUTPUT ;;
+              *)               echo "mode=evening" >> $GITHUB_OUTPUT ;;
+            esac
           fi
+          echo "Triggered by: ${{ github.event_name }} '${{ github.event.schedule }}'"
 
       - name: Configure git identity
         run: |
