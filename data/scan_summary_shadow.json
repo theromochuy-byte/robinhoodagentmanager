@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-30T20:46:02.779381+00:00",
-  "scan_date": "2026-12-30",
+  "as_of": "2026-12-31T01:43:11.105691+00:00",
+  "scan_date": "2026-12-31",
   "regime": {
     "spy_ema20": "bull",
     "vix": 14.55,
@@ -27,10 +27,10 @@
       "quality_score": 0.4618,
       "bars_since_break": 6,
       "neckline": 212.9399,
-      "last_price": 212.65,
-      "stop": 193.708,
-      "target_1R": 234.642,
-      "target_2R": 255.109
+      "last_price": 212.81,
+      "stop": 193.7065,
+      "target_1R": 234.6435,
+      "target_2R": 255.1119
     }
   ],
   "triggered_today": [],

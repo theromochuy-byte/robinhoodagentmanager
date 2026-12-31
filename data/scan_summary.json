@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-30T20:46:02.393705+00:00",
-  "scan_date": "2026-12-30",
+  "as_of": "2026-12-31T01:43:10.783628+00:00",
+  "scan_date": "2026-12-31",
   "regime": {
     "spy_ema20": "bull",
     "vix": 14.55,
@@ -27,10 +27,10 @@
       "quality_score": 0.4618,
       "bars_since_break": 6,
       "neckline": 212.9399,
-      "last_price": 212.65,
-      "stop": 193.708,
-      "target_1R": 234.642,
-      "target_2R": 255.109
+      "last_price": 212.81,
+      "stop": 193.7065,
+      "target_1R": 234.6435,
+      "target_2R": 255.1119
     },
     {
       "symbol": "ZS",
@@ -39,10 +39,10 @@
       "quality_score": 0.3661,
       "bars_since_break": 12,
       "neckline": 293.5,
-      "last_price": 305.79,
-      "stop": 274.2565,
-      "target_1R": 318.3035,
-      "target_2R": 340.327
+      "last_price": 304.55,
+      "stop": 274.2562,
+      "target_1R": 318.3038,
+      "target_2R": 340.3275
     },
     {
       "symbol": "DG",
@@ -51,10 +51,10 @@
       "quality_score": 0.3153,
       "bars_since_break": 15,
       "neckline": 144.2125,
-      "last_price": 142.205,
-      "stop": 137.3947,
-      "target_1R": 152.3653,
-      "target_2R": 159.8506
+      "last_price": 141.9,
+      "stop": 137.395,
+      "target_1R": 152.365,
+      "target_2R": 159.85
     },
     {
       "symbol": "PANW",
@@ -63,10 +63,10 @@
       "quality_score": 0.2129,
       "bars_since_break": 23,
       "neckline": 503.5,
-      "last_price": 523.5,
-      "stop": 470.9397,
-      "target_1R": 538.2271,
-      "target_2R": 571.8708
+      "last_price": 522.9,
+      "stop": 470.9398,
+      "target_1R": 538.227,
+      "target_2R": 571.8706
     },
     {
       "symbol": "AMZN",
@@ -75,10 +75,10 @@
       "quality_score": 0.2105,
       "bars_since_break": 23,
       "neckline": 273.23,
-      "last_price": 271.37,
-      "stop": 256.8458,
-      "target_1R": 291.2542,
-      "target_2R": 308.4584
+      "last_price": 271.71,
+      "stop": 256.8466,
+      "target_1R": 291.2534,
+      "target_2R": 308.4568
     },
     {
       "symbol": "ZS",
@@ -87,10 +87,10 @@
       "quality_score": 0.2075,
       "bars_since_break": 23,
       "neckline": 290.28,
-      "last_price": 305.79,
-      "stop": 274.66,
-      "target_1R": 310.34,
-      "target_2R": 328.18
+      "last_price": 304.55,
+      "stop": 274.6595,
+      "target_1R": 310.3405,
+      "target_2R": 328.1811
     },
     {
       "symbol": "AMZN",
@@ -99,10 +99,10 @@
       "quality_score": 0.2019,
       "bars_since_break": 23,
       "neckline": 273.23,
-      "last_price": 271.37,
-      "stop": 261.5858,
-      "target_1R": 286.5142,
-      "target_2R": 298.9784
+      "last_price": 271.71,
+      "stop": 261.5866,
+      "target_1R": 286.5134,
+      "target_2R": 298.9768
     },
     {
       "symbol": "DIS",
@@ -111,10 +111,10 @@
       "quality_score": 0.1096,
       "bars_since_break": 30,
       "neckline": 134.39,
-      "last_price": 134.95,
-      "stop": 127.3281,
-      "target_1R": 141.9619,
-      "target_2R": 149.2788
+      "last_price": 134.82,
+      "stop": 127.3282,
+      "target_1R": 141.9618,
+      "target_2R": 149.2786
     }
   ],
   "triggered_today": [],
