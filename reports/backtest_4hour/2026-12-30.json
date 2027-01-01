@@ -1,9 +1,28 @@
 {
   "date": "2026-12-30",
-  "new_entries": 0,
+  "new_entries": 1,
   "closed_today": 0,
-  "open_count": 19,
-  "entries": [],
+  "open_count": 20,
+  "entries": [
+    {
+      "symbol": "ABT",
+      "type": "inverse_hns",
+      "neckline": 110.44,
+      "stop": 104.1331,
+      "target_2R": 125.3938,
+      "risk_per_share": 7.0869,
+      "shares": 3.3717,
+      "break_time": "2026-12-30T14:30:00Z",
+      "bars_since_break": 1,
+      "in_pullback": true,
+      "last_close": 111.43,
+      "last_bar_time": "2026-12-30T18:30:00Z",
+      "scan_date": "2026-12-30",
+      "entry": 111.43,
+      "entry_time": "2026-12-30T18:30:00Z",
+      "status": "open"
+    }
+  ],
   "closed": [],
   "watching_count": 1
 }
